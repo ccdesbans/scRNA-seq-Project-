@@ -2,7 +2,15 @@
 
 ## Research Question
 
-## Dataset
+## Dataset: Population-scale cross-disorder atlas of the human prefrontal cortex at single-cell resolution
+The study analyzed brain samples from 1,494 human donors, including neurotypical controls and individuals with eight major brain-related conditions: Alzheimer’s disease, diffuse Lewy body disease, vascular dementia, Parkinson’s disease, tauopathies, frontotemporal dementia, schizophrenia, and bipolar disorder. In total, the dataset includes over 6.3 million single nuclei from the dorsolateral prefrontal cortex (DLPFC). The cohort is diverse: nearly half of all donors displayed neuropsychiatric symptoms, and about one fifth carried multiple diagnoses. The atlas provides a rich characterization of neurons, glial cells, immune cells, and vascular-associated cells, enabling comparisons across both aging and disease states.
+
+Preprint publication (bioRxiv):
+https://doi.org/10.1101/2024.10.31.24316513
+
+CellxGene Portal (CZI Science):
+https://cellxgene.cziscience.com/collections/84ce6837-548d-4a1f-919f-0bc0d9a3952f
+
 
 ## Methods
 ### Quality Control/Filtering
