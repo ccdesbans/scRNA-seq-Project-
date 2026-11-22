@@ -7,11 +7,14 @@ library(ggplot2)
 set.seed(2026)
 theme_set(theme_minimal(base_size = 12))
 
-project_dir <- Sys.getenv("SINGLE_CELL_PROJECT_DIR", unset = getwd())
-data_dir <- Sys.getenv("SINGLE_CELL_OUTPUT_DIR",
-                       unset = file.path(project_dir, "results"))
-review_dir <- Sys.getenv("SINGLE_CELL_REVIEW_DIR",
-                         unset = file.path(project_dir, "results", "checkup_review"))
+# Locate the existing project and its saved results
+project_dir <- path.expand("~/Desktop/single cell projekat")
+
+# Read previously prepared metadata
+data_dir <- file.path(project_dir, "results")
+
+# Save the QC review outputs
+review_dir <- file.path(project_dir, "results", "checkup_review")
 figure_dir <- file.path(review_dir, "figures")
 min_nuclei <- 30L # Exploratory donor-cell-type criterion; not a nucleus filter.
 dir.create(figure_dir, recursive = TRUE, showWarnings = FALSE)
@@ -152,3 +155,4 @@ writeLines(c(
 ), file.path(review_dir, "interpretation_and_next_steps.txt"))
 capture.output(sessionInfo(), file = file.path(review_dir, "sessionInfo.txt"))
 message("QC review saved to: ", review_dir)
+
