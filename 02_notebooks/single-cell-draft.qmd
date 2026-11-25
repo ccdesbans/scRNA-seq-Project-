@@ -170,6 +170,29 @@ exploratory criterion for constructing donor-level profiles, not a nucleus-level
 quality threshold. No nuclei or donor profiles have been removed on this basis.
 
 ```{r}
+#| label: donor-nucleus-summary
+
+# Display donor coverage and nucleus counts before thresholding
+knitr::kable(
+  donor_summary,
+  digits = 1,
+  col.names = c(
+    "Cell type",
+    "Group",
+    "Selected donors",
+    "Donors with nuclei",
+    "Total nuclei",
+    "Mean nuclei per donor",
+    "Median nuclei per donor"
+  )
+)
+```
+
+Mean and median nucleus counts include all selected donors, including
+donor–cell-type combinations with zero nuclei. These summaries are
+calculated before applying any minimum-nucleus threshold.
+
+```{r}
 #| label: nuclei-per-donor
 print(p_nuclei)
 ```

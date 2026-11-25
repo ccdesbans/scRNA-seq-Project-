@@ -114,6 +114,30 @@ nuclei_per_donor <- as.data.frame(table(
 names(nuclei_per_donor)[3] <- "n_nuclei"
 nuclei_per_donor$group <- selected$group[
   match(nuclei_per_donor$donor_id, selected$donor_id)]
+# Summarise nucleus availability by cell type and diagnosis group
+summary_values <- aggregate(
+  n_nuclei ~ cell_type + group,
+  data = nuclei_per_donor,
+  FUN = function(x) {
+    c(
+      n_selected_donors = length(x),
+      n_donors_with_nuclei = sum(x > 0),
+      total_nuclei = sum(x),
+      mean_nuclei_per_donor = mean(x),
+      median_nuclei_per_donor = median(x)
+    )
+  }
+)
+
+# Convert the summary statistics into separate columns
+donor_summary <- cbind(
+  summary_values[c("cell_type", "group")],
+  as.data.frame(summary_values$n_nuclei)
+)
+
+# Display and save the donor summary
+print(donor_summary)
+save_table(donor_summary, "donor_nucleus_summary.csv")
 nuclei_per_donor$eligible_at_30 <- nuclei_per_donor$n_nuclei >= min_nuclei
 eligible_counts <- with(nuclei_per_donor,
   as.data.frame(table(cell_type[eligible_at_30], group[eligible_at_30])))
@@ -122,7 +146,7 @@ print(eligible_counts)
 save_table(nuclei_per_donor, "donor_celltype_eligibility.csv")
 save_table(eligible_counts, "eligible_donor_counts.csv")
 
-p_nuclei <- ggplot(nuclei_per_donor, aes(group, n_nuclei, fill = group)) +
+p_nuclei <- ggplot(nuclei_per_donor, aes(group, n_nuclei, fill = group))+ 
   geom_boxplot(outlier.shape = NA) +
   geom_jitter(width = 0.15, height = 0, alpha = 0.25, size = 0.7) +
   geom_hline(yintercept = min_nuclei, linetype = "dashed") +
