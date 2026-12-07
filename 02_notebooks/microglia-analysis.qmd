@@ -1,0 +1,199 @@
+---
+title: "Microglia in Alzheimer's disease"
+subtitle: "Normalisation, technical effects, marker validation, pseudobulk DE and pathways"
+format:
+  html:
+    theme: cosmo
+    toc: true
+    toc-depth: 2
+    number-sections: true
+    code-fold: true
+    embed-resources: true
+execute:
+  echo: true
+  warning: true
+  message: false
+editor: source
+---
+
+# Microglia Transcriptional Analysis in Alzheimer's Disease 
+
+## Context 
+
+Alzheimer's Disease (AD) is one of the world's most prominent and devastating neurodegenerative diseases, leading to cognitive decline, memory issues, and loss of executive functioning that contributes to 50-75% of all dementia cases. Much of AD research has centered around extracellular amyloid and intracellular tau fibril accumulation. More recently, it is expanding to investigate all factors contributing to disease progression, like cardiovascular risk factors, socioeconomic history, and research into different cell types in the nervous system, like microglia.
+
+Microglia are the immune cells of the nervous system that are responsible for the upkeep of neurons for their proper functioning through debris clearing, pruning synapses, and interaction/communication with all cell types in the brain. In relation to AD, microglia are thus responsible for phagocytosis (cleaning up) of amyloid, but can create chronic inflammation, inducing long-term neuronal damage. With their role in neuronal upkeep, it is essential to further investigate the role of microglia in AD pathogenesis.
+
+## Aim
+
+Our overall research question is this: How are microglia and astrocytes transcriptionally altered in Alzheimer's disease?
+
+For this part of the analysis, this notebook will focus on identifying gene expression and pathway changes in microglia from the AD group vs control group in the MSSM cohort through pseudobulk analysis.
+
+## Set-Up
+
+The first part of this project prepared the data with quality checks through donor selection (selected donors labelled `normal` with `AD_status = No` as controls, and donors labelled `dementia || Alzheimer disease` with `AD_status = Yes` as AD), age selection (above 65, grouped by 65-74, 75-79, and 80+), and data quality checks with identification of RNA counts, genes, mitochondrial reads, and nuclei counts. The minimum limit proposed was 30 nuclei per donor and cell type (microglia and astrocytes), and the removal of donors with fewer than 30 nuclei per cell type has been applied in the differential expression portion.
+
+Before proceeding with this notebook, please have run the scripts and Quarto document from the first portion, including "01_prepare_data.R", "02_QC_review.R", and "single-cell-draft.qmd." Next, run all necessary scripts to generate required output for this Quarto document, including "helper_functions.R", "03_seurat_processing.R", "04_microglia_markers.R", "05_microglia_pseudobulk_DE.R", and "06_microglia_pathways.R." If necessary, restart R sessions between running each script if errors occur due to memory limits.
+
+In this first chunk, please replace the first path for setting the system environment with your own path to the project. All output should already be located in this folder as it should have been used in the previous scripts as well.
+
+```{r}
+#| label: setup
+#| include: false
+library(knitr)
+Sys.setenv(SINGLE_CELL_PROJECT_DIR = path.expand("~/Desktop/AIDA/scRNA Transcriptomics/Project"))
+project_dir <- Sys.getenv("SINGLE_CELL_PROJECT_DIR", unset = normalizePath(".."))
+proc <- file.path(project_dir, "results", "seurat_processing")
+microglia <- file.path(project_dir, "results", "microglia")
+read <- function(dir, file) read.csv(file.path(dir, file))
+fig <- function(dir, file) include_graphics(file.path(dir, "figures", file))
+```
+
+## **Normalisation, variable genes and PCA**
+
+```{r}
+kable(read(proc, "processing_parameters.csv"))
+fig(proc, "elbow_plot.png")
+```
+
+These analyses come from the "03_seurat_processing.R" script. Log-normalized values were used for PCA, clustering and visualization only. Differential expression used raw counts summed per donor. Of the 3000 highly variable genes chosen, 2,978 genes were included after excluding any of those that might be mitochondrial, ribosomal, or sex-related.
+
+The number of PCs changed from the initial 30 to 15 after visualizing the elbow plot for the best dimensional reduction, as much of the variance explained levels off after 15 PCs.
+
+## **Technical effects and batch correction**
+
+```{r}
+fig(proc, "pc_covariate_r2.png")
+fig(proc, "umap_pca.png")
+fig(proc, "umap_pca_donor.png")
+fig(proc, "umap_harmony_donor.png")
+```
+
+Again, for reference, the code for checking these technical effects and batch correction is included in the "03_seurat_processing.R" script. In the first heat map, it is clear that cell_type is the primary differentiation as it has almost a 1.0 R², and in the PCA analysis within each cell type separated, there is greater influence of donor_id as a co-variate across PCs, as well as sex for astrocytes.
+
+Within the microglia heatmap, donor_id explained much of the variance with an R² around 0.5, and AD/control status explaining almost none. Thus, many of the differences in expression are due to differences between individuals, leading to support of pseudobulk to analyze the cells overall.
+
+The sequencing depth, represented with log10_counts, explains about 30% of the variance of PC1 with and without harmony used, most likely due different RNA content between cells.
+
+However, with harmony used, there is only the cell_type association in the first PC, and no influence from donor_id in the rest of the PCs.
+
+In the individual PC UMAPs, the cell_type differentiation is clear, but the rest of the co-variates of AD vs control, sex, and age are well mixed within each cluster. Finally, for the UMAP comparison between donor_id with and without harmony, the clusters are better mixed and less spread out with harmony than without. Thus, harmony will be used to best reduce confounding error. However, since it is only accounted for in clustering and UMAP, it will not affect the DE analysis to come.
+
+## **Microglia definition and marker validation**
+
+```{r}
+fig(microglia, "marker_dotplot.png")
+fig(microglia, "umap_clusters.png")
+kable(read(microglia, "cluster_marker_scores.csv"), digits = 2)
+kable(read(microglia, "exclusion_summary.csv"))
+```
+
+From the "04_microglia_markers.R" script, we can visualize common expression markers to confirm cell types, and possibly exclude clusters based on if there is any contamination.
+
+Cluster 10 had a score of 0.20 for microglia, but a higher score of 0.38 for neuron as seen in the cluster marker scores table, so it was then excluded. This was similar for clusters 39 and 46, suggesting potential neuronal contamination or microglia-neuron doublets. As this analysis was based on a subset of maximum 100 nuclei per donor, we then applied exclusionary measures to those nuclei with higher ratios of specific neuronal genes. When doing so, 2.7% of microglia nuclei were excluded. However, repeating the differential expression on the data without any exclusion gave almost identical results, so contamination is not a major analytical issue.
+
+Clusters 1, 12, 24, 27, and 38 also had high scores for perivascular expression. However, since most of this expression was driven by high CD163 levels, they were retained as nuclei as this could also represent activation of microglia. However, there is a risk of perivascular inclusion. DAM-like clusters were kept because they represent disease-activated microglial states, and are important in our analysis.
+
+## **Pseudobulk design**
+
+To investigate expression changes overall in microglia, the nuclei were summed and further analyzed together in pseudobulk, mimicking bulk RNA-sequencing of cell types instead of single cells.
+
+```{r}
+donors <- read(microglia, "donors_included.csv")
+kable(as.data.frame(table(Group = donors$group, Sex = donors$sex)))
+nuc <- aggregate(n_nuclei ~ group, donors, summary)
+nuc <- do.call(data.frame, c(nuc, check.names = FALSE))
+kable(nuc, digits = 0)
+```
+
+Here, we first created our model in the "05_microglia_pseudobulk_DE.R" script. Of the 443 donors kept with over 30 nuclei per cell type, 294 were classified as AD, with 192 (65%) being female, and 149 were classified as controls, with 84 (56%) being female. These sex imbalances were accounted for by including sex as a covariate in our model. Overall, AD donors contributed more microglia, which could be due to microgliosis or due to sampling.
+
+Model: \`\~ group + sex + age_band\`, edgeR quasi-likelihood, donors with ≥ 30 microglia.
+
+## **Pseudobulk quality checks**
+
+```{r}
+fig(microglia, "pseudobulk_mds.png")
+fig(microglia, "pvalue_histogram.png")
+kable(head(read(microglia, "sex_positive_control.csv")[, c("gene_name", "logFC", "FDR")], 10), digits = 3)
+```
+
+For the differential expression quality check in the MDS, it is clear that both group and sex classifications are well mixed, which is to be expected with subtle disease effects.
+
+In the P-value histogram, there is a sharp peak around 0, meaning there is a significant AD signal across genes, as a flat histogram would indicate no signal.
+
+Finally, for the sex positive control table with sex-related genes, the strongest are Y-linked, with XIST being lower in males as predicted, confirming the sample labels and model works correctly.
+
+## **Differential expression results**
+
+```{r}
+de <- read(microglia, "DE_main.csv")
+data.frame(tested = nrow(de), FDR_0.05 = sum(de$FDR < 0.05),
+           up = sum(de$FDR < 0.05 & de$logFC > 0), down = sum(de$FDR < 0.05 & de$logFC < 0))
+fig(microglia, "volcano.png")
+kable(head(de[, c("gene_name", "logFC", "logCPM", "PValue", "FDR")], 20), digits = 3)
+fig(microglia, "top_genes_heatmap.png")
+```
+
+Of the 12,640 genes tested, 1,728 are significant with 890 up-regulated and 838 down-regulated. However, since most of these expression changes are small, most significance comes from less than 1.6-fold changes.
+
+Looking at the volcano plot and gene table, there is a clear shift from typical homeostasis in healthy cells towards activation of phagocytosis. APOE and GPNMB are up regulated with positive fold changes in AD microglia versus control microglia, making sense as they are core disease-associated microglia genes. Additionally, the homeostatic CX3CR1 gene and AD risk gene BIN1 were decreased with a negative fold change in AD microglia compared to controls.
+
+The other most significant fold-change increases in AD microglia came from PTPRG, PLXNC1, and ALCAM, which are all involved in cell adhesion and signaling, showing the increase of phagocytosis activity.
+
+The genes most strongly downregulated included chemokines CCL3L1 and CCL4L2 and heat-shock/stress gene DNAJA4. These are normally sensitive to circumstances of death and post-mortem tissue handling, so the high values in the heatmap could be due to a small number of donors/controls. Thus, these differences could be due to tissue handling versus AD pathology, with no post-mortem interval to adjust for these differences.
+
+The LINC00996, LINC02698, LINC02397, and ENSG genes are related to long non-coding RNAs or unannotated genes, and are reported but not interpreted further as their functions are unknown.
+
+In the heatmap, it is clear that most of the genetic expression differences occur at a small scale, with consistent overall shifts, with some genes more upregulated/downregulated in controls than AD donors, versus a distinct on/off trend.
+
+## **Sensitivity analyses**
+
+```{r}
+kable(read(microglia, "sensitivity_summary.csv"), digits = 2)
+```
+
+All other analysis, like increasing the minimum nuclei per donor and cell type to 50, having no age exclusion, using exact age criteria with donors who have known ages, and no neuronal exclusion from previous analysis, led to very similar result with 0.94-1 log FC correlation values with mostly overlapping significant genes, and only a decrease when there was an overall decrease in donors with the differing age criteria. Thus, our analysis holds robust and support our parameter choice.
+
+## **Pathway enrichment**
+
+```{r}
+fig(microglia, "gsea_top_pathways.png")
+kable(read(microglia, "gsea_custom.csv")[, c("pathway", "NES", "padj", "size")], digits = 3)
+kable(head(read(microglia, "gsea_hallmark.csv")[, c("pathway", "NES", "padj", "size")], 10), digits = 3)
+```
+
+In the dot plot, it seems there is increased changes in endolysosomal and phagocytic components, with go terms for negative regulation of autophagy, plasma membrane organization, endosomal transport, developmental growth, and regulation of cell adhesion, indicative of an activated microglial state.
+
+There is also a decrease in ribosome biogenesis, cytoplasmic translation, and rRNA processing in AD donors, leading to the decrease in reactome decreases like influenza infection and nonsense-meditated-decay as are driven by the same ribosomal protein genes. So, overall, there is a clear signal that there are lower ribosomal and translation gene expression in AD microglia, potentially leading to altered protein synthesis. Finally, the TNFalpha-signaling-via-NF-kB shows the decreased stress response genes, leading to greater disease states in AD microglia.
+
+## **Interpretation**
+
+Our analysis of 443 donors, with majority female and the AD group, showed there were consistent, widespread genetic changes in AD microglia compared to controls. However, most of these changes were on a small scale, with less than 1.6-fold changes. The most prominent signal change was the shift from homeostatsis to a more activated, phagocytic microglial state, as evidenced by higher APOE and GPNMB expression, and lower CX3CR1 and BIN1 expression. Additionally, it was further proven with higher endolysosomal and membrane-trafficking pathways, with some increase of the DAM-like (disease-activation related genes) signature expression.
+
+There was also a clear decrease in expression in stress-response genes and ribosomal/translation genes, indicating a greater diseased state with the potential to miss needed responses to disease and dysfunctional protein synthesis. However, this should be interpreted cautiously as these factors could be due to post-mortem tissue handling and RNA quality, that was not able to be adjusted for in our analysis. Overall, the small, but significant changes in AD microglia from APOE, BIN1, etc. genes support genetic expression differences, but it cannot be determined from this cross-sectional analysis if these are causal or resulting from AD pathology.
+
+For our next analysis, we will be looking at genetic expression differences in astrocytes in AD vs control donors, and finally comparing the differences with microglial expression to determine their role in AD pathology.
+
+## **Limitations**
+
+\- Single-nucleus data under-detect some microglial activation genes.
+
+\- Age is modelled in bands because some ages are recorded only as 80+.
+
+\- Technical batch and post-mortem interval were not available; stress-response and ribosomal genes may partly reflect these factors.
+
+\- Ambient RNA was not corrected; low-level neuronal transcripts were present in microglial profiles.
+
+\- Clustering and exclusion were based on a subsample of up to 100 nuclei per donor; some CD163-positive clusters may include perivascular macrophages.
+
+\- AD donors outnumber controls about 2:1, limiting power for the control group.
+
+\- Cross-sectional design: associations, not causes.
+
+## **Reproducibility**
+
+```{r}
+cat(readLines(file.path(microglia, "sessionInfo_DE.txt")), sep = "\n")
+```
