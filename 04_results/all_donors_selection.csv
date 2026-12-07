@@ -1,0 +1,1043 @@
+"donor_id","sex","AD_status","disease","development_stage","group","age_80plus_unspecified","age_exact","selected"
+"Donor_469","male","No","vascular dementia","40-year-old stage",NA,FALSE,40,FALSE
+"Donor_647","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_58","male","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_1246","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_554","male","No","dementia || schizophrenia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_1078","male","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_576","male","No","schizophrenia","49-year-old stage",NA,FALSE,49,FALSE
+"Donor_1039","female","No","dementia || Parkinson disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1011","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_79","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1020","female","No","tauopathy","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_1450","female","No","dementia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_485","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1045","male","No","normal","46-year-old stage","Control",FALSE,46,FALSE
+"Donor_936","female","No","dementia || vascular dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_945","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_515","male","No","normal","58-year-old stage","Control",FALSE,58,FALSE
+"Donor_345","female","No","normal","82-year-old stage","Control",FALSE,82,TRUE
+"Donor_1348","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_296","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_887","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1289","female","No","normal","65-year-old stage","Control",FALSE,65,TRUE
+"Donor_1222","male","No","dementia || schizophrenia || Parkinson disease","57-year-old stage",NA,FALSE,57,FALSE
+"Donor_71","female","Yes","dementia || Alzheimer disease","62-year-old stage","AD",FALSE,62,FALSE
+"Donor_415","female","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_25","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1371","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_551","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_886","male","No","dementia || schizophrenia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_587","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_492","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1219","female","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_1282","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_888","female","No","vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_486","male","No","normal","51-year-old stage","Control",FALSE,51,FALSE
+"Donor_274","female","No","dementia || Parkinson disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_702","female","No","tauopathy","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_1324","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_421","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_1367","female","Yes","dementia || Alzheimer disease || Lewy body dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_1391","female","Yes","dementia || Alzheimer disease || Lewy body dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_1071","female","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_139","female","No","dementia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_1154","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_505","female","No","normal","76-year-old stage","Control",FALSE,76,TRUE
+"Donor_147","male","No","dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_322","male","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_653","male","No","schizophrenia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1374","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_846","female","No","amyotrophic lateral sclerosis","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_374","female","No","normal","52-year-old stage","Control",FALSE,52,FALSE
+"Donor_881","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1270","female","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_667","male","Yes","dementia || Alzheimer disease || Lewy body dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1089","female","No","dementia || vascular dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_669","male","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_72","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_978","male","No","dementia || schizophrenia || head injury","63-year-old stage",NA,FALSE,63,FALSE
+"Donor_386","female","Yes","dementia || Alzheimer disease","72-year-old stage","AD",FALSE,72,TRUE
+"Donor_1202","male","No","normal","72-year-old stage","Control",FALSE,72,TRUE
+"Donor_216","male","No","vascular dementia","63-year-old stage",NA,FALSE,63,FALSE
+"Donor_762","female","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_1118","male","No","dementia || schizophrenia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_905","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_792","male","Yes","dementia || Alzheimer disease || Lewy body dementia","67-year-old stage",NA,FALSE,67,FALSE
+"Donor_1122","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_807","female","Yes","dementia || Alzheimer disease || Lewy body dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_658","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_719","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_872","male","No","dementia || argyrophilic grain disease","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_558","female","No","dementia || schizophrenia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_808","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_741","female","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_580","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_984","male","Yes","dementia || Alzheimer disease","69-year-old stage","AD",FALSE,69,TRUE
+"Donor_132","male","No","schizophrenia","53-year-old stage",NA,FALSE,53,FALSE
+"Donor_1261","female","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_1363","female","No","dementia || schizophrenia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1403","female","No","schizophrenia","53-year-old stage",NA,FALSE,53,FALSE
+"Donor_1215","female","No","Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1093","male","Yes","dementia || Alzheimer disease || Lewy body dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_105","female","No","dementia || schizophrenia","69-year-old stage",NA,FALSE,69,FALSE
+"Donor_966","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_718","male","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_1165","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1087","female","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_1462","male","No","normal","53-year-old stage","Control",FALSE,53,FALSE
+"Donor_986","male","No","dementia || schizophrenia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_1485","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_998","male","Yes","dementia || Alzheimer disease || schizophrenia || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_289","male","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_1473","female","No","dementia || vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_176","male","No","normal","56-year-old stage","Control",FALSE,56,FALSE
+"Donor_618","male","Yes","dementia || vascular dementia || Alzheimer disease","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_948","male","Yes","dementia || Alzheimer disease","62-year-old stage","AD",FALSE,62,FALSE
+"Donor_87","female","No","dementia || Parkinson disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_596","female","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_255","male","No","vascular dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_630","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_359","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_916","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_824","male","No","dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_584","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_292","female","No","normal","60-year-old stage","Control",FALSE,60,FALSE
+"Donor_662","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_210","female","No","dementia || Lewy body dementia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_199","female","No","dementia || schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_448","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_921","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1463","male","No","schizophrenia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_1483","female","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_145","male","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1073","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_88","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_955","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_4","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_480","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1240","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1489","female","No","dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_381","male","No","dementia || head injury","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_1109","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_600","male","Yes","dementia || Alzheimer disease || Lewy body dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_578","female","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_504","male","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_409","male","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_889","male","No","tauopathy","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_1044","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_1255","female","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_1156","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_188","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1426","male","Yes","dementia || Alzheimer disease","68-year-old stage","AD",FALSE,68,TRUE
+"Donor_1004","female","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_649","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1210","female","No","dementia || schizophrenia","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_774","male","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_1393","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_252","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_358","male","No","schizophrenia","32-year-old stage",NA,FALSE,32,FALSE
+"Donor_385","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_933","male","No","Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_543","male","No","dementia || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1272","male","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_1129","female","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_1025","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_939","male","Yes","dementia || vascular dementia || Alzheimer disease","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_994","male","No","dementia || schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_1090","male","No","normal","58-year-old stage","Control",FALSE,58,FALSE
+"Donor_919","female","Yes","dementia || vascular dementia || Alzheimer disease","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_48","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_981","female","No","dementia || amyotrophic lateral sclerosis","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_793","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1095","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_1488","male","No","dementia || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_457","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1448","male","Yes","dementia || Alzheimer disease","71-year-old stage","AD",FALSE,71,TRUE
+"Donor_654","male","Yes","dementia || Alzheimer disease || Lewy body dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1143","female","No","dementia || schizophrenia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_62","female","No","dementia || schizophrenia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_379","male","No","frontotemporal dementia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_257","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_597","male","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_1150","female","No","normal","40-year-old stage","Control",FALSE,40,FALSE
+"Donor_1253","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_325","female","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_1102","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1300","male","No","tauopathy","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1227","female","No","normal","86-year-old stage","Control",FALSE,86,TRUE
+"Donor_855","male","No","schizophrenia","52-year-old stage",NA,FALSE,52,FALSE
+"Donor_1474","male","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_155","female","No","Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_378","male","No","dementia || schizophrenia","61-year-old stage",NA,FALSE,61,FALSE
+"Donor_1142","female","No","dementia || normal pressure hydrocephalus","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_245","male","No","normal","75-year-old stage","Control",FALSE,75,TRUE
+"Donor_821","female","Yes","dementia || Alzheimer disease","77-year-old stage","AD",FALSE,77,TRUE
+"Donor_918","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1179","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_902","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_113","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_583","male","No","vascular dementia || progressive supranuclear palsy","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_1379","female","No","dementia || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1460","female","No","dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_764","male","Yes","dementia || vascular dementia || Alzheimer disease","67-year-old stage",NA,FALSE,67,FALSE
+"Donor_637","male","No","normal","49-year-old stage","Control",FALSE,49,FALSE
+"Donor_193","male","Yes","dementia || Alzheimer disease || Lewy body dementia","66-year-old stage",NA,FALSE,66,FALSE
+"Donor_299","male","No","dementia || schizophrenia","56-year-old stage",NA,FALSE,56,FALSE
+"Donor_636","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_489","male","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_461","female","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_1292","female","Yes","dementia || Alzheimer disease || frontotemporal dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1290","male","No","schizophrenia","69-year-old stage",NA,FALSE,69,FALSE
+"Donor_218","male","No","normal","80-year-old stage","Control",FALSE,80,TRUE
+"Donor_1287","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_148","male","No","dementia || schizophrenia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_643","female","Yes","dementia || Alzheimer disease","75-year-old stage","AD",FALSE,75,TRUE
+"Donor_50","female","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_560","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_397","female","Yes","dementia || vascular dementia || Alzheimer disease","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1280","male","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_126","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_946","male","No","normal","42-year-old stage","Control",FALSE,42,FALSE
+"Donor_1015","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_49","female","No","normal","68-year-old stage","Control",FALSE,68,TRUE
+"Donor_150","male","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_644","male","No","dementia || Parkinson disease","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_842","male","No","normal","50-year-old stage","Control",FALSE,50,FALSE
+"Donor_952","male","No","dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1338","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_300","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_827","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_459","female","No","dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_303","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_997","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1236","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_818","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_439","female","Yes","dementia || Alzheimer disease || Lewy body dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_968","male","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_659","male","Yes","dementia || vascular dementia || Alzheimer disease","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1320","female","No","normal","55-year-old stage","Control",FALSE,55,FALSE
+"Donor_1487","female","Yes","dementia || Alzheimer disease","72-year-old stage","AD",FALSE,72,TRUE
+"Donor_529","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_19","male","No","dementia || schizophrenia","59-year-old stage",NA,FALSE,59,FALSE
+"Donor_991","male","No","normal","39-year-old stage","Control",FALSE,39,FALSE
+"Donor_363","male","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_927","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1069","male","No","dementia","45-year-old stage",NA,FALSE,45,FALSE
+"Donor_924","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_344","female","Yes","dementia || Alzheimer disease || Lewy body dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_447","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_993","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_843","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_41","male","No","major depressive disorder || tauopathy","53-year-old stage",NA,FALSE,53,FALSE
+"Donor_971","female","No","normal","52-year-old stage","Control",FALSE,52,FALSE
+"Donor_1188","male","No","dementia || Parkinson disease","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_1085","female","Yes","dementia || Alzheimer disease","72-year-old stage","AD",FALSE,72,TRUE
+"Donor_506","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_574","female","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_1277","male","No","normal","75-year-old stage","Control",FALSE,75,TRUE
+"Donor_11","male","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1478","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_196","female","No","dementia || schizophrenia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_1442","female","Yes","dementia || vascular dementia || Alzheimer disease || schizophrenia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_1037","female","No","normal","86-year-old stage","Control",FALSE,86,TRUE
+"Donor_988","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_931","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_692","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1398","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1056","female","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_1123","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_1199","female","No","normal","67-year-old stage","Control",FALSE,67,TRUE
+"Donor_1223","female","No","dementia || schizophrenia || Parkinson disease","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_207","male","No","normal","35-year-old stage","Control",FALSE,35,FALSE
+"Donor_896","male","Yes","dementia || vascular dementia || Alzheimer disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1390","male","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1133","male","No","schizophrenia","38-year-old stage",NA,FALSE,38,FALSE
+"Donor_608","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_1491","female","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_89","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_429","male","No","normal","49-year-old stage","Control",FALSE,49,FALSE
+"Donor_1295","female","Yes","dementia || Alzheimer disease || Lewy body dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1446","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_311","male","No","normal","82-year-old stage","Control",FALSE,82,TRUE
+"Donor_162","female","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_212","female","No","dementia || schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_500","male","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_610","male","Yes","dementia || Alzheimer disease","72-year-old stage","AD",FALSE,72,TRUE
+"Donor_809","female","No","schizophrenia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_980","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_800","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_70","male","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1168","female","No","dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_757","male","No","dementia || schizophrenia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_938","male","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_852","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_847","male","Yes","dementia || Alzheimer disease || Lewy body dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_109","female","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_1228","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_33","male","No","dementia || schizophrenia || Parkinson disease","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_1258","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1283","female","No","schizophrenia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_708","female","No","vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1438","female","No","normal","77-year-old stage","Control",FALSE,77,TRUE
+"Donor_1186","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_352","male","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_387","female","No","dementia || Lewy body dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_265","male","No","normal","77-year-old stage","Control",FALSE,77,TRUE
+"Donor_763","male","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_181","male","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_114","male","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_722","female","No","dementia || Lewy body dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_680","male","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_471","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_171","male","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_355","female","No","dementia","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_184","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_689","male","Yes","dementia || Alzheimer disease","75-year-old stage","AD",FALSE,75,TRUE
+"Donor_256","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_249","male","No","schizophrenia","59-year-old stage",NA,FALSE,59,FALSE
+"Donor_532","male","Yes","dementia || Alzheimer disease","58-year-old stage","AD",FALSE,58,FALSE
+"Donor_1241","male","No","normal","83-year-old stage","Control",FALSE,83,TRUE
+"Donor_838","female","No","dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_476","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_426","male","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_56","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_401","male","No","normal","47-year-old stage","Control",FALSE,47,FALSE
+"Donor_1094","male","No","Lewy body dementia","67-year-old stage",NA,FALSE,67,FALSE
+"Donor_712","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_850","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_839","female","No","normal","76-year-old stage","Control",FALSE,76,TRUE
+"Donor_432","male","No","dementia || frontotemporal dementia","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_726","female","No","dementia || schizophrenia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_497","female","Yes","dementia || Alzheimer disease || Lewy body dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_836","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1016","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_1256","female","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_783","female","No","normal","45-year-old stage","Control",FALSE,45,FALSE
+"Donor_398","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1265","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_565","male","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_1063","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1212","male","No","dementia || schizophrenia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_36","male","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_510","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_814","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_729","female","Yes","dementia || Alzheimer disease || Lewy body dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_1182","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_716","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1452","female","No","dementia || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_456","male","No","normal","58-year-old stage","Control",FALSE,58,FALSE
+"Donor_965","female","No","normal","67-year-old stage","Control",FALSE,67,TRUE
+"Donor_642","female","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_356","female","No","normal","82-year-old stage","Control",FALSE,82,TRUE
+"Donor_898","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_775","male","No","normal","86-year-old stage","Control",FALSE,86,TRUE
+"Donor_408","male","No","schizophrenia","54-year-old stage",NA,FALSE,54,FALSE
+"Donor_1492","male","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_867","female","No","dementia || schizophrenia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1059","male","No","normal","70-year-old stage","Control",FALSE,70,TRUE
+"Donor_392","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_66","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1097","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_869","female","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_304","female","No","schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_942","female","No","dementia || progressive supranuclear palsy","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_844","female","No","dementia || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_51","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1312","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_194","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_761","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_189","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1401","female","No","schizophrenia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_652","male","No","dementia || schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_498","male","No","normal","24-year-old stage","Control",FALSE,24,FALSE
+"Donor_73","male","Yes","dementia || Alzheimer disease","64-year-old stage","AD",FALSE,64,FALSE
+"Donor_396","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_789","male","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_1160","male","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_220","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_164","male","No","dementia || vascular dementia || schizophrenia","59-year-old stage",NA,FALSE,59,FALSE
+"Donor_1166","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1394","male","No","dementia || schizophrenia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_828","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_875","female","No","dementia || Parkinson disease","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_534","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_1005","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_106","male","No","normal","70-year-old stage","Control",FALSE,70,TRUE
+"Donor_237","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_195","female","No","dementia || Lewy body dementia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_932","male","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_973","female","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_635","male","No","normal","74-year-old stage","Control",FALSE,74,TRUE
+"Donor_1103","female","No","dementia || Parkinson disease","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_1440","female","Yes","dementia || Alzheimer disease || Lewy body dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_1411","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_266","male","No","normal","68-year-old stage","Control",FALSE,68,TRUE
+"Donor_65","female","No","normal","61-year-old stage","Control",FALSE,61,FALSE
+"Donor_131","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1457","female","No","tauopathy","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_816","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1054","female","Yes","dementia || Alzheimer disease","76-year-old stage","AD",FALSE,76,TRUE
+"Donor_1019","male","Yes","dementia || Alzheimer disease || Lewy body dementia","69-year-old stage",NA,FALSE,69,FALSE
+"Donor_700","female","Yes","dementia || Alzheimer disease || frontotemporal dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1014","female","Yes","dementia || vascular dementia || Alzheimer disease","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_1314","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_874","male","Yes","dementia || major depressive disorder || Alzheimer disease || Lewy body dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_1062","male","No","normal","70-year-old stage","Control",FALSE,70,TRUE
+"Donor_539","male","No","dementia || schizophrenia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_302","female","Yes","dementia || Alzheimer disease || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_661","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_841","female","No","dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1213","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_261","female","No","amyotrophic lateral sclerosis","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_101","male","No","dementia || Lewy body dementia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_169","male","No","dementia || head injury","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_873","male","Yes","dementia || Alzheimer disease","64-year-old stage","AD",FALSE,64,FALSE
+"Donor_756","male","No","dementia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_125","female","No","dementia || vascular dementia || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1395","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_187","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_784","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1372","female","No","progressive supranuclear palsy","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_1413","male","Yes","dementia || Alzheimer disease","68-year-old stage","AD",FALSE,68,TRUE
+"Donor_854","female","No","dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1421","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_857","female","Yes","dementia || Alzheimer disease || schizophrenia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_944","male","Yes","dementia || Alzheimer disease","67-year-old stage","AD",FALSE,67,TRUE
+"Donor_107","male","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_14","male","No","normal","65-year-old stage","Control",FALSE,65,TRUE
+"Donor_146","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_664","male","No","dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_930","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1110","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_1175","male","No","normal","76-year-old stage","Control",FALSE,76,TRUE
+"Donor_810","male","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1224","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_445","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_1151","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_495","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_136","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_413","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1362","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1321","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_258","female","No","dementia || schizophrenia || Parkinson disease","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_347","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_835","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_118","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_1116","female","No","normal","83-year-old stage","Control",FALSE,83,TRUE
+"Donor_315","male","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_371","male","No","dementia || schizophrenia","58-year-old stage",NA,FALSE,58,FALSE
+"Donor_958","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_1206","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_441","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_1041","male","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_1369","male","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_1043","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_925","male","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_1148","female","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_705","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1033","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1368","male","No","normal","48-year-old stage","Control",FALSE,48,FALSE
+"Donor_1047","male","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1268","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1167","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_967","male","No","dementia || Parkinson disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1022","male","No","normal","55-year-old stage","Control",FALSE,55,FALSE
+"Donor_546","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_168","male","Yes","dementia || Alzheimer disease || Lewy body dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_177","female","No","normal","28-year-old stage","Control",FALSE,28,FALSE
+"Donor_153","female","No","dementia || frontotemporal dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_1430","male","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_324","male","No","dementia","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_422","male","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_309","male","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_458","male","No","dementia || schizophrenia","52-year-old stage",NA,FALSE,52,FALSE
+"Donor_765","female","Yes","dementia || Alzheimer disease || schizophrenia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_744","male","No","schizophrenia","56-year-old stage",NA,FALSE,56,FALSE
+"Donor_179","male","No","dementia || schizophrenia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_227","male","No","normal","48-year-old stage","Control",FALSE,48,FALSE
+"Donor_297","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_671","male","No","schizophrenia","63-year-old stage",NA,FALSE,63,FALSE
+"Donor_391","male","No","dementia || schizophrenia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_725","female","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_1328","male","Yes","dementia || Alzheimer disease || schizophrenia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_606","male","No","dementia || frontotemporal dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1061","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_483","female","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_1080","male","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_557","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1121","male","No","dementia || vascular dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1135","female","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_377","male","No","dementia || multiple sclerosis","61-year-old stage",NA,FALSE,61,FALSE
+"Donor_491","female","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_488","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1443","male","No","normal","52-year-old stage","Control",FALSE,52,FALSE
+"Donor_186","male","No","dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_564","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_699","male","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_1035","female","No","normal","81-year-old stage","Control",FALSE,81,TRUE
+"Donor_736","female","No","dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_380","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_859","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_455","female","Yes","dementia || Alzheimer disease || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1471","male","Yes","dementia || Alzheimer disease","65-year-old stage","AD",FALSE,65,TRUE
+"Donor_1012","male","Yes","dementia || Alzheimer disease || Lewy body dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_957","male","No","normal","31-year-old stage","Control",FALSE,31,FALSE
+"Donor_776","male","No","normal","38-year-old stage","Control",FALSE,38,FALSE
+"Donor_612","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_760","female","No","normal","72-year-old stage","Control",FALSE,72,TRUE
+"Donor_1048","male","Yes","dementia || Alzheimer disease","58-year-old stage","AD",FALSE,58,FALSE
+"Donor_307","male","No","normal","56-year-old stage","Control",FALSE,56,FALSE
+"Donor_622","female","No","dementia || vascular dementia || head injury","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_241","male","No","dementia || schizophrenia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_974","female","No","schizophrenia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_438","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_121","female","Yes","dementia || vascular dementia || Alzheimer disease","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_530","female","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_853","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_222","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_884","female","No","dementia || Lewy body dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_687","female","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_589","male","No","dementia || Parkinson disease","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_384","male","No","Lewy body dementia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_770","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1458","male","Yes","dementia || Alzheimer disease","67-year-old stage","AD",FALSE,67,TRUE
+"Donor_1176","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_29","male","No","Parkinson disease","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_509","female","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1428","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_351","female","No","dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_1288","female","No","normal","41-year-old stage","Control",FALSE,41,FALSE
+"Donor_383","male","No","vascular dementia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_12","male","Yes","dementia || vascular dementia || Alzheimer disease","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1301","male","Yes","dementia || Alzheimer disease","69-year-old stage","AD",FALSE,69,TRUE
+"Donor_1021","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_77","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_5","male","No","schizophrenia","58-year-old stage",NA,FALSE,58,FALSE
+"Donor_172","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_511","male","No","schizophrenia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1060","male","No","normal","67-year-old stage","Control",FALSE,67,TRUE
+"Donor_269","male","No","schizophrenia","57-year-old stage",NA,FALSE,57,FALSE
+"Donor_679","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1104","male","No","dementia || vascular dementia || argyrophilic grain disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_777","male","No","normal","61-year-old stage","Control",FALSE,61,FALSE
+"Donor_1433","male","No","normal","61-year-old stage","Control",FALSE,61,FALSE
+"Donor_440","male","No","dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_174","male","Yes","dementia || Alzheimer disease","69-year-old stage","AD",FALSE,69,TRUE
+"Donor_1432","female","No","schizophrenia","36-year-old stage",NA,FALSE,36,FALSE
+"Donor_598","female","No","dementia || schizophrenia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_990","male","No","dementia || schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_262","female","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_797","male","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_463","male","No","argyrophilic grain disease","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_595","female","Yes","dementia || Alzheimer disease || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1130","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_284","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_747","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1105","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1459","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1066","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_200","male","No","normal","58-year-old stage","Control",FALSE,58,FALSE
+"Donor_1124","female","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_796","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1336","female","No","normal","20-year-old stage","Control",FALSE,20,FALSE
+"Donor_40","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_677","male","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1177","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_46","female","No","schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_929","female","Yes","dementia || Alzheimer disease || amyotrophic lateral sclerosis","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_1481","male","No","dementia || Parkinson disease","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_956","male","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_866","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_627","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_698","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_1399","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_451","female","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_424","female","No","dementia || Parkinson disease","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_977","male","Yes","dementia || Alzheimer disease","75-year-old stage","AD",FALSE,75,TRUE
+"Donor_1072","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1107","male","No","normal","72-year-old stage","Control",FALSE,72,TRUE
+"Donor_1461","male","Yes","dementia || Alzheimer disease || frontotemporal dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1108","female","No","vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1422","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_178","male","No","dementia","69-year-old stage",NA,FALSE,69,FALSE
+"Donor_914","male","Yes","dementia || Alzheimer disease","69-year-old stage","AD",FALSE,69,TRUE
+"Donor_1356","female","No","vascular dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_569","male","No","normal","60-year-old stage","Control",FALSE,60,FALSE
+"Donor_1350","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1383","female","Yes","dementia || vascular dementia || Alzheimer disease","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_283","male","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_660","male","Yes","dementia || Alzheimer disease","55-year-old stage","AD",FALSE,55,FALSE
+"Donor_733","female","Yes","dementia || Alzheimer disease","76-year-old stage","AD",FALSE,76,TRUE
+"Donor_264","female","No","head injury","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_582","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_1034","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_130","male","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_115","female","No","normal","57-year-old stage","Control",FALSE,57,FALSE
+"Donor_538","female","Yes","dementia || Alzheimer disease","76-year-old stage","AD",FALSE,76,TRUE
+"Donor_98","female","No","normal","86-year-old stage","Control",FALSE,86,TRUE
+"Donor_928","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_166","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1357","female","Yes","dementia || Alzheimer disease || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_790","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1381","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_949","female","No","dementia || schizophrenia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_1233","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_695","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_320","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_943","male","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_678","female","No","vascular dementia || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_895","male","No","schizophrenia","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_272","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1380","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_769","female","Yes","dementia || Alzheimer disease || Parkinson disease","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_740","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1409","male","No","dementia || Parkinson disease","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1416","female","Yes","dementia || Alzheimer disease || Lewy body dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_382","male","No","Parkinson disease","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_288","female","No","normal","41-year-old stage","Control",FALSE,41,FALSE
+"Donor_1269","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_849","female","No","dementia || multiple sclerosis","39-year-old stage",NA,FALSE,39,FALSE
+"Donor_951","male","Yes","dementia || Alzheimer disease","76-year-old stage","AD",FALSE,76,TRUE
+"Donor_573","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_645","male","Yes","dementia || Alzheimer disease","79-year-old stage","AD",FALSE,79,TRUE
+"Donor_685","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_423","male","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1466","female","Yes","dementia || Alzheimer disease","79-year-old stage","AD",FALSE,79,TRUE
+"Donor_454","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_759","male","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_259","male","Yes","dementia || Alzheimer disease || Lewy body dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_219","male","No","dementia || schizophrenia","62-year-old stage",NA,FALSE,62,FALSE
+"Donor_1431","male","Yes","dementia || Alzheimer disease || schizophrenia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_1147","female","Yes","dementia || vascular dementia || Alzheimer disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1082","female","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_165","female","No","dementia || Parkinson disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1250","male","No","normal","56-year-old stage","Control",FALSE,56,FALSE
+"Donor_607","male","No","dementia || schizophrenia","66-year-old stage",NA,FALSE,66,FALSE
+"Donor_1329","male","No","normal","43-year-old stage","Control",FALSE,43,FALSE
+"Donor_1490","female","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_433","male","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_1345","male","No","dementia || schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_909","male","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_1274","male","No","normal","88-year-old stage","Control",FALSE,88,TRUE
+"Donor_615","female","Yes","dementia || Alzheimer disease","66-year-old stage","AD",FALSE,66,TRUE
+"Donor_287","male","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_38","male","No","brain neoplasm","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_907","male","No","normal","35-year-old stage","Control",FALSE,35,FALSE
+"Donor_1141","female","No","dementia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_1184","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_496","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_305","female","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_1084","female","Yes","dementia || Alzheimer disease || Lewy body dementia","56-year-old stage",NA,FALSE,56,FALSE
+"Donor_1052","female","Yes","dementia || Alzheimer disease","79-year-old stage","AD",FALSE,79,TRUE
+"Donor_524","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_1243","female","No","normal","87-year-old stage","Control",FALSE,87,TRUE
+"Donor_1323","female","Yes","dementia || vascular dementia || Alzheimer disease","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_1331","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_863","female","Yes","dementia || Alzheimer disease","66-year-old stage","AD",FALSE,66,TRUE
+"Donor_1414","female","No","normal","67-year-old stage","Control",FALSE,67,TRUE
+"Donor_60","male","Yes","dementia || Alzheimer disease","68-year-old stage","AD",FALSE,68,TRUE
+"Donor_1353","female","No","Lewy body dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_370","female","No","normal","49-year-old stage","Control",FALSE,49,FALSE
+"Donor_2","male","No","normal","42-year-old stage","Control",FALSE,42,FALSE
+"Donor_1081","male","No","normal","55-year-old stage","Control",FALSE,55,FALSE
+"Donor_152","male","Yes","dementia || Alzheimer disease || Lewy body dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_1076","female","No","normal","70-year-old stage","Control",FALSE,70,TRUE
+"Donor_340","female","No","dementia || schizophrenia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1067","female","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_475","male","No","dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_1099","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_326","male","No","normal","88-year-old stage","Control",FALSE,88,TRUE
+"Donor_53","male","No","dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1023","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_1309","male","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_27","female","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_123","female","Yes","dementia || Alzheimer disease || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1006","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_24","male","No","normal","52-year-old stage","Control",FALSE,52,FALSE
+"Donor_1303","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_395","male","No","dementia || frontotemporal dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_1098","male","No","normal","79-year-old stage","Control",FALSE,79,TRUE
+"Donor_1018","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_877","male","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1259","male","No","schizophrenia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_271","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_418","male","No","dementia","66-year-old stage",NA,FALSE,66,FALSE
+"Donor_1365","female","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_247","female","Yes","dementia || Alzheimer disease || Lewy body dementia","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_55","female","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_1138","male","No","normal","53-year-old stage","Control",FALSE,53,FALSE
+"Donor_1480","male","No","dementia || schizophrenia","61-year-old stage",NA,FALSE,61,FALSE
+"Donor_1192","female","No","schizophrenia","50-year-old stage",NA,FALSE,50,FALSE
+"Donor_901","female","No","dementia","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_860","male","No","Lewy body dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1424","female","No","schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_59","male","Yes","dementia || Alzheimer disease","76-year-old stage","AD",FALSE,76,TRUE
+"Donor_590","female","Yes","dementia || Alzheimer disease || brain neoplasm","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_134","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_890","female","No","schizophrenia","62-year-old stage",NA,FALSE,62,FALSE
+"Donor_1064","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_779","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_520","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_568","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1482","male","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_1384","female","No","dementia || Parkinson disease","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_414","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_985","male","No","vascular dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_767","male","No","schizophrenia","69-year-old stage",NA,FALSE,69,FALSE
+"Donor_90","male","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_623","male","Yes","dementia || vascular dementia || Alzheimer disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_1050","female","No","dementia || tauopathy","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_1373","female","Yes","dementia || Alzheimer disease || Lewy body dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_870","female","No","normal","87-year-old stage","Control",FALSE,87,TRUE
+"Donor_525","male","No","dementia || brain neoplasm","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_280","male","No","normal","60-year-old stage","Control",FALSE,60,FALSE
+"Donor_995","male","No","dementia || schizophrenia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_982","male","Yes","dementia || Alzheimer disease","72-year-old stage","AD",FALSE,72,TRUE
+"Donor_268","male","No","dementia || Parkinson disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_704","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1263","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_848","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_817","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_468","male","No","normal","74-year-old stage","Control",FALSE,74,TRUE
+"Donor_317","male","No","normal","75-year-old stage","Control",FALSE,75,TRUE
+"Donor_1298","female","Yes","dementia || Alzheimer disease","59-year-old stage","AD",FALSE,59,FALSE
+"Donor_263","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1465","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_663","male","No","normal","38-year-old stage","Control",FALSE,38,FALSE
+"Donor_840","female","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_67","female","No","dementia || vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_831","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1425","female","No","dementia || schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_30","female","No","normal","71-year-old stage","Control",FALSE,71,TRUE
+"Donor_555","male","No","schizophrenia","54-year-old stage",NA,FALSE,54,FALSE
+"Donor_755","male","No","Lewy body dementia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_1436","female","No","Parkinson disease","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_739","male","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1306","female","No","brain neoplasm","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_940","male","Yes","dementia || Alzheimer disease || Lewy body dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_96","female","No","tauopathy","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_819","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_651","male","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_170","male","No","dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_953","female","No","normal","81-year-old stage","Control",FALSE,81,TRUE
+"Donor_17","male","Yes","dementia || Alzheimer disease","71-year-old stage","AD",FALSE,71,TRUE
+"Donor_94","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_970","male","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_1112","female","No","dementia || schizophrenia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1479","female","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_229","female","No","Parkinson disease","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1307","female","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_318","female","Yes","dementia || Alzheimer disease","64-year-old stage","AD",FALSE,64,FALSE
+"Donor_1086","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1170","female","No","dementia || amyotrophic lateral sclerosis","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1358","male","Yes","dementia || Alzheimer disease || Lewy body dementia","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_437","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_656","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1434","female","Yes","dementia || Alzheimer disease","79-year-old stage","AD",FALSE,79,TRUE
+"Donor_35","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_617","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_127","female","No","dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_768","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1232","female","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_129","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1221","female","No","dementia || schizophrenia","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_665","female","Yes","dementia || Alzheimer disease","65-year-old stage","AD",FALSE,65,TRUE
+"Donor_339","female","No","vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1075","female","Yes","dementia || Alzheimer disease || Lewy body dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_278","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_44","male","No","dementia || Lewy body dementia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_904","male","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_562","female","No","dementia || brain neoplasm","58-year-old stage",NA,FALSE,58,FALSE
+"Donor_1231","female","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_74","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_275","female","No","dementia || vascular dementia || schizophrenia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_95","female","No","dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_474","male","No","vascular dementia","41-year-old stage",NA,FALSE,41,FALSE
+"Donor_144","male","No","dementia || post-traumatic stress disorder","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_732","female","No","dementia || vascular dementia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_878","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_78","female","Yes","dementia || Alzheimer disease","79-year-old stage","AD",FALSE,79,TRUE
+"Donor_61","female","No","normal","78-year-old stage","Control",FALSE,78,TRUE
+"Donor_743","female","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_3","female","No","dementia || schizophrenia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_465","male","No","schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_206","female","No","tauopathy","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_742","male","No","brain neoplasm","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_298","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_442","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_192","male","No","dementia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_694","male","No","dementia || schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_788","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_676","male","No","normal","36-year-old stage","Control",FALSE,36,FALSE
+"Donor_964","male","No","schizophrenia","59-year-old stage",NA,FALSE,59,FALSE
+"Donor_1203","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1385","female","No","vascular dementia","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_372","female","No","normal","70-year-old stage","Control",FALSE,70,TRUE
+"Donor_703","male","Yes","dementia || Alzheimer disease","70-year-old stage","AD",FALSE,70,TRUE
+"Donor_290","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_362","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_825","male","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_579","male","Yes","dementia || Alzheimer disease","75-year-old stage","AD",FALSE,75,TRUE
+"Donor_710","male","Yes","dementia || Alzheimer disease","77-year-old stage","AD",FALSE,77,TRUE
+"Donor_1046","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1291","male","No","normal","41-year-old stage","Control",FALSE,41,FALSE
+"Donor_885","female","No","dementia || schizophrenia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1173","male","No","dementia || Lewy body dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_1257","male","No","schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_323","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_57","female","No","dementia || tauopathy","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_1284","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1344","female","Yes","dementia || Alzheimer disease || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_234","male","Yes","dementia || vascular dementia || Alzheimer disease","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_1111","female","No","normal","88-year-old stage","Control",FALSE,88,TRUE
+"Donor_526","male","No","dementia || schizophrenia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_883","male","No","dementia || Lewy body dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_962","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_233","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_277","female","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_394","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_243","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_34","male","No","normal","52-year-old stage","Control",FALSE,52,FALSE
+"Donor_1218","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_533","male","Yes","dementia || Alzheimer disease || schizophrenia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_575","female","Yes","dementia || Alzheimer disease","69-year-old stage","AD",FALSE,69,TRUE
+"Donor_861","female","No","normal","88-year-old stage","Control",FALSE,88,TRUE
+"Donor_279","female","No","dementia","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_1407","female","No","dementia || schizophrenia","89-year-old stage",NA,FALSE,89,FALSE
+"Donor_225","female","No","dementia || vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1126","male","No","schizophrenia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_157","male","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_780","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_467","male","No","dementia || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_795","male","No","dementia || frontotemporal dementia","63-year-old stage",NA,FALSE,63,FALSE
+"Donor_1316","female","No","normal","72-year-old stage","Control",FALSE,72,TRUE
+"Donor_365","male","No","tauopathy","54-year-old stage",NA,FALSE,54,FALSE
+"Donor_858","male","No","normal","19-year-old stage","Control",FALSE,19,FALSE
+"Donor_791","male","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_1049","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_969","female","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_369","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_518","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_214","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_528","male","No","dementia || schizophrenia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1352","female","No","dementia || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_215","female","No","dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_1249","female","Yes","dementia || vascular dementia || Alzheimer disease","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_709","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_282","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_427","female","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_490","male","No","schizophrenia","32-year-old stage",NA,FALSE,32,FALSE
+"Donor_1279","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_376","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_1145","male","No","normal","86-year-old stage","Control",FALSE,86,TRUE
+"Donor_1315","male","Yes","dementia || Alzheimer disease || Lewy body dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_1327","female","No","dementia || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_753","male","No","dementia || tauopathy","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_487","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_167","male","No","dementia || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_507","male","Yes","dementia || Alzheimer disease","63-year-old stage","AD",FALSE,63,FALSE
+"Donor_236","male","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_1419","male","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_937","female","No","schizophrenia","80-year-old stage",NA,FALSE,80,FALSE
+"Donor_1008","female","Yes","dementia || vascular dementia || Alzheimer disease","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_723","female","Yes","dementia || Alzheimer disease","60-year-old stage","AD",FALSE,60,FALSE
+"Donor_983","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1302","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_912","male","No","normal","83-year-old stage","Control",FALSE,83,TRUE
+"Donor_619","female","No","dementia || schizophrenia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_143","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_128","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_570","male","No","schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_1244","female","No","normal","57-year-old stage","Control",FALSE,57,FALSE
+"Donor_1285","male","No","normal","42-year-old stage","Control",FALSE,42,FALSE
+"Donor_798","female","Yes","dementia || Alzheimer disease","58-year-old stage","AD",FALSE,58,FALSE
+"Donor_42","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1351","female","No","normal","64-year-old stage","Control",FALSE,64,FALSE
+"Donor_864","female","Yes","dementia || Alzheimer disease || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_273","male","No","dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_834","female","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_484","female","Yes","dementia || Alzheimer disease || Lewy body dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_13","male","No","dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_276","female","No","dementia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_987","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_911","female","Yes","dementia || Alzheimer disease","86-year-old stage","AD",FALSE,86,TRUE
+"Donor_1163","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1335","male","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_544","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_26","male","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1296","male","No","dementia || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_481","male","Yes","dementia || Alzheimer disease || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_502","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1427","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_293","male","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_407","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_159","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_535","female","No","multiple sclerosis","25-year-old stage",NA,FALSE,25,FALSE
+"Donor_75","male","Yes","dementia || Alzheimer disease","80-year-old stage","AD",FALSE,80,TRUE
+"Donor_1051","female","No","dementia || schizophrenia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1197","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_1238","male","No","vascular dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_76","female","Yes","dementia || Alzheimer disease","71-year-old stage","AD",FALSE,71,TRUE
+"Donor_690","female","No","dementia || frontotemporal dementia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_420","female","No","schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_624","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_348","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_724","male","No","dementia || schizophrenia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_54","male","No","normal","82-year-old stage","Control",FALSE,82,TRUE
+"Donor_1115","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_341","male","Yes","dementia || vascular dementia || Alzheimer disease","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_688","female","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_221","male","Yes","dementia || Alzheimer disease","87-year-old stage","AD",FALSE,87,TRUE
+"Donor_312","male","No","dementia || Lewy body dementia","66-year-old stage",NA,FALSE,66,FALSE
+"Donor_947","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1349","female","No","dementia || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1361","male","No","dementia || head injury","57-year-old stage",NA,FALSE,57,FALSE
+"Donor_151","female","No","normal","73-year-old stage","Control",FALSE,73,TRUE
+"Donor_1180","male","No","schizophrenia","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_900","female","Yes","dementia || Alzheimer disease","85-year-old stage","AD",FALSE,85,TRUE
+"Donor_319","female","No","dementia || Lewy body dementia","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_110","female","No","Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_375","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_876","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_18","male","No","normal","54-year-old stage","Control",FALSE,54,FALSE
+"Donor_1031","female","Yes","dementia || Alzheimer disease","65-year-old stage","AD",FALSE,65,TRUE
+"Donor_477","female","No","normal","85-year-old stage","Control",FALSE,85,TRUE
+"Donor_254","male","No","dementia || Parkinson disease","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1237","female","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_892","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1106","male","No","normal","89-year-old stage","Control",FALSE,89,TRUE
+"Donor_1226","male","Yes","dementia || Alzheimer disease","73-year-old stage","AD",FALSE,73,TRUE
+"Donor_156","male","No","normal","53-year-old stage","Control",FALSE,53,FALSE
+"Donor_707","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_108","male","No","dementia || schizophrenia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1445","male","No","normal","53-year-old stage","Control",FALSE,53,FALSE
+"Donor_1140","male","No","frontotemporal dementia","63-year-old stage",NA,FALSE,63,FALSE
+"Donor_209","female","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_154","male","Yes","dementia || Alzheimer disease || Lewy body dementia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_1220","male","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_935","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_720","female","No","normal","76-year-old stage","Control",FALSE,76,TRUE
+"Donor_826","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_683","female","No","vascular dementia","82-year-old stage",NA,FALSE,82,FALSE
+"Donor_1333","female","No","tauopathy","88-year-old stage",NA,FALSE,88,FALSE
+"Donor_329","female","No","vascular dementia","77-year-old stage",NA,FALSE,77,FALSE
+"Donor_1469","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_517","female","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_1234","female","Yes","dementia || Alzheimer disease || schizophrenia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_92","male","No","dementia || Parkinson disease","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_591","male","No","normal","48-year-old stage","Control",FALSE,48,FALSE
+"Donor_1057","male","No","dementia || Lewy body dementia","75-year-old stage",NA,FALSE,75,FALSE
+"Donor_425","female","Yes","dementia || Alzheimer disease","83-year-old stage","AD",FALSE,83,TRUE
+"Donor_697","male","No","normal","65-year-old stage","Control",FALSE,65,TRUE
+"Donor_731","female","No","Parkinson disease","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_373","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1444","female","No","normal","67-year-old stage","Control",FALSE,67,TRUE
+"Donor_1042","male","No","schizophrenia || brain neoplasm","57-year-old stage",NA,FALSE,57,FALSE
+"Donor_10","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1074","female","No","dementia || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_593","male","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_120","male","Yes","dementia || Alzheimer disease || Parkinson disease","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_521","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_894","male","No","normal","53-year-old stage","Control",FALSE,53,FALSE
+"Donor_893","female","Yes","dementia || Alzheimer disease","65-year-old stage","AD",FALSE,65,TRUE
+"Donor_1239","male","Yes","dementia || Alzheimer disease","81-year-old stage","AD",FALSE,81,TRUE
+"Donor_1164","female","Yes","dementia || Alzheimer disease || frontotemporal dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_801","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1038","male","Yes","dementia || Alzheimer disease","78-year-old stage","AD",FALSE,78,TRUE
+"Donor_625","male","No","normal","66-year-old stage","Control",FALSE,66,TRUE
+"Donor_1493","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1441","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_411","female","No","tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_235","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_182","female","No","dementia","61-year-old stage",NA,FALSE,61,FALSE
+"Donor_1322","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1464","female","Yes","dementia || Alzheimer disease || Lewy body dementia","84-year-old stage",NA,FALSE,84,FALSE
+"Donor_641","male","No","dementia || schizophrenia","54-year-old stage",NA,FALSE,54,FALSE
+"Donor_85","female","No","schizophrenia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_253","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_603","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_1079","female","Yes","dementia || Alzheimer disease || Lewy body dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_86","female","No","dementia || Parkinson disease || progressive supranuclear palsy","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_1198","female","No","dementia || Parkinson disease","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_1036","male","No","dementia || Lewy body dementia","81-year-old stage",NA,FALSE,81,FALSE
+"Donor_9","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1297","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_1077","male","Yes","dementia || Alzheimer disease || Lewy body dementia","65-year-old stage",NA,FALSE,65,FALSE
+"Donor_16","female","Yes","dementia || Alzheimer disease","89-year-old stage","AD",FALSE,89,TRUE
+"Donor_158","male","No","dementia || tauopathy","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_512","female","No","normal","84-year-old stage","Control",FALSE,84,TRUE
+"Donor_910","female","No","vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_566","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_923","female","Yes","dementia || Alzheimer disease","59-year-old stage","AD",FALSE,59,FALSE
+"Donor_482","male","No","normal","61-year-old stage","Control",FALSE,61,FALSE
+"Donor_906","male","No","dementia || schizophrenia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_190","female","No","normal","81-year-old stage","Control",FALSE,81,TRUE
+"Donor_782","male","No","Lewy body dementia","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_1134","male","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_1456","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_829","female","No","dementia || Parkinson disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1169","male","Yes","dementia || Alzheimer disease","74-year-old stage","AD",FALSE,74,TRUE
+"Donor_1429","male","No","normal","27-year-old stage","Control",FALSE,27,FALSE
+"Donor_1026","male","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_891","female","No","normal","87-year-old stage","Control",FALSE,87,TRUE
+"Donor_328","male","No","dementia || schizophrenia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1065","female","No","normal","69-year-old stage","Control",FALSE,69,TRUE
+"Donor_360","male","No","normal","63-year-old stage","Control",FALSE,63,FALSE
+"Donor_1248","female","No","dementia || frontotemporal dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_336","female","No","progressive supranuclear palsy","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_64","female","No","dementia || tauopathy","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_1245","male","No","normal","77-year-old stage","Control",FALSE,77,TRUE
+"Donor_805","male","No","normal","42-year-old stage","Control",FALSE,42,FALSE
+"Donor_1304","female","No","dementia || schizophrenia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_1058","female","No","dementia","85-year-old stage",NA,FALSE,85,FALSE
+"Donor_714","male","No","Parkinson disease","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_1267","male","Yes","dementia || Alzheimer disease","77-year-old stage","AD",FALSE,77,TRUE
+"Donor_963","female","No","normal","49-year-old stage","Control",FALSE,49,FALSE
+"Donor_203","male","No","normal","75-year-old stage","Control",FALSE,75,TRUE
+"Donor_868","male","Yes","dementia || Alzheimer disease || Lewy body dementia","60-year-old stage",NA,FALSE,60,FALSE
+"Donor_1271","female","No","dementia || schizophrenia","79-year-old stage",NA,FALSE,79,FALSE
+"Donor_453","female","No","Parkinson disease","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_405","male","Yes","dementia || vascular dementia || Alzheimer disease","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_1311","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_639","female","No","Lewy body dementia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_1053","female","Yes","dementia || Alzheimer disease","88-year-old stage","AD",FALSE,88,TRUE
+"Donor_1","female","No","dementia || schizophrenia","76-year-old stage",NA,FALSE,76,FALSE
+"Donor_913","male","Yes","dementia || vascular dementia || Alzheimer disease","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_244","female","Yes","dementia || Alzheimer disease || schizophrenia","71-year-old stage",NA,FALSE,71,FALSE
+"Donor_1276","male","No","dementia || frontotemporal dementia","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_536","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_879","male","No","vascular dementia","72-year-old stage",NA,FALSE,72,FALSE
+"Donor_832","male","Yes","dementia || Alzheimer disease || Lewy body dementia","73-year-old stage",NA,FALSE,73,FALSE
+"Donor_553","male","Yes","dementia || Alzheimer disease","77-year-old stage","AD",FALSE,77,TRUE
+"Donor_464","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_823","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_493","male","No","vascular dementia","83-year-old stage",NA,FALSE,83,FALSE
+"Donor_975","female","Yes","dementia || Alzheimer disease || Lewy body dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_738","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_1030","male","No","normal","36-year-old stage","Control",FALSE,36,FALSE
+"Donor_1260","male","No","dementia || vascular dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_851","male","Yes","dementia || Alzheimer disease","84-year-old stage","AD",FALSE,84,TRUE
+"Donor_1162","female","No","dementia","80 year-old and over stage",NA,TRUE,NA,FALSE
+"Donor_343","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_613","female","Yes","dementia || Alzheimer disease || Lewy body dementia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_15","male","No","normal","51-year-old stage","Control",FALSE,51,FALSE
+"Donor_444","male","No","dementia || frontotemporal dementia","74-year-old stage",NA,FALSE,74,FALSE
+"Donor_588","male","No","schizophrenia","43-year-old stage",NA,FALSE,43,FALSE
+"Donor_561","male","Yes","dementia || Alzheimer disease || normal pressure hydrocephalus","87-year-old stage",NA,FALSE,87,FALSE
+"Donor_230","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_39","female","Yes","dementia || Alzheimer disease","82-year-old stage","AD",FALSE,82,TRUE
+"Donor_399","male","No","vascular dementia","70-year-old stage",NA,FALSE,70,FALSE
+"Donor_684","male","No","normal","59-year-old stage","Control",FALSE,59,FALSE
+"Donor_1281","male","No","normal","54-year-old stage","Control",FALSE,54,FALSE
+"Donor_585","male","No","schizophrenia","78-year-old stage",NA,FALSE,78,FALSE
+"Donor_112","female","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_306","female","No","normal","80 year-old and over stage","Control",TRUE,NA,TRUE
+"Donor_197","male","No","dementia","64-year-old stage",NA,FALSE,64,FALSE
+"Donor_1070","male","No","normal","62-year-old stage","Control",FALSE,62,FALSE
+"Donor_1275","male","Yes","dementia || Alzheimer disease","80 year-old and over stage","AD",TRUE,NA,TRUE
+"Donor_1207","male","No","normal pressure hydrocephalus","86-year-old stage",NA,FALSE,86,FALSE
+"Donor_393","male","Yes","dementia || Alzheimer disease","67-year-old stage","AD",FALSE,67,TRUE
+"Donor_366","male","No","normal","83-year-old stage","Control",FALSE,83,TRUE
+"Donor_979","male","No","dementia","68-year-old stage",NA,FALSE,68,FALSE
+"Donor_640","male","No","normal","45-year-old stage","Control",FALSE,45,FALSE

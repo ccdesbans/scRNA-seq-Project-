@@ -1,0 +1,7 @@
+Source: MSSM_Cohort
+Source dimensions: 4140453 x 34176
+All extracted values were checked: finite, non-negative and integer-valued.
+Integer-valued data alone do not establish original count provenance.
+Source and matrix-derived QC values differ; the cause remains unconfirmed.
+No additional nucleus-level filtering was applied.
+Cell-type annotations are inherited from the authors.

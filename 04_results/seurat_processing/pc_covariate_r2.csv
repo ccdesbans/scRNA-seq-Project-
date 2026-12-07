@@ -1,0 +1,391 @@
+"embedding","covariate","PC","R2"
+"PCA, both cell types","cell_type",1,0.971376226861576
+"PCA, both cell types","cell_type",2,0.0023145919452886
+"PCA, both cell types","cell_type",3,0.000516535881766922
+"PCA, both cell types","cell_type",4,0.000248115123717474
+"PCA, both cell types","cell_type",5,8.01655232106624e-05
+"PCA, both cell types","cell_type",6,0.00347401719123097
+"PCA, both cell types","cell_type",7,2.22656342574457e-06
+"PCA, both cell types","cell_type",8,0.000663963350621799
+"PCA, both cell types","cell_type",9,6.32107475362353e-06
+"PCA, both cell types","cell_type",10,0.000396371583520572
+"PCA, both cell types","cell_type",11,0.000682843196791239
+"PCA, both cell types","cell_type",12,0.000206223897054381
+"PCA, both cell types","cell_type",13,0.000240752483985029
+"PCA, both cell types","cell_type",14,3.56101105924989e-06
+"PCA, both cell types","cell_type",15,0.000127482609602825
+"PCA, both cell types","donor_id",1,0.0285976703031391
+"PCA, both cell types","donor_id",2,0.108712432968235
+"PCA, both cell types","donor_id",3,0.427823658640119
+"PCA, both cell types","donor_id",4,0.510669203086504
+"PCA, both cell types","donor_id",5,0.173590166172151
+"PCA, both cell types","donor_id",6,0.160127458908427
+"PCA, both cell types","donor_id",7,0.219680158513433
+"PCA, both cell types","donor_id",8,0.221866201933272
+"PCA, both cell types","donor_id",9,0.300474890269262
+"PCA, both cell types","donor_id",10,0.400792734753345
+"PCA, both cell types","donor_id",11,0.250889754355981
+"PCA, both cell types","donor_id",12,0.220071416947333
+"PCA, both cell types","donor_id",13,0.293493805547286
+"PCA, both cell types","donor_id",14,0.157399196316831
+"PCA, both cell types","donor_id",15,0.239935494670034
+"PCA, both cell types","group",1,0.000135257456089
+"PCA, both cell types","group",2,0.00262728436128623
+"PCA, both cell types","group",3,0.00250160003473243
+"PCA, both cell types","group",4,0.000696822647903494
+"PCA, both cell types","group",5,0.00533763310553592
+"PCA, both cell types","group",6,8.28989880807818e-06
+"PCA, both cell types","group",7,0.000644435894947892
+"PCA, both cell types","group",8,0.000752689074020263
+"PCA, both cell types","group",9,0.0106616138498697
+"PCA, both cell types","group",10,0.0117668304817178
+"PCA, both cell types","group",11,5.10708396173065e-06
+"PCA, both cell types","group",12,0.0145108172706184
+"PCA, both cell types","group",13,0.00345926518122286
+"PCA, both cell types","group",14,0.00355966217719228
+"PCA, both cell types","group",15,0.00417920869647437
+"PCA, both cell types","sex",1,4.36382830980575e-05
+"PCA, both cell types","sex",2,0.000768257449543674
+"PCA, both cell types","sex",3,2.77266631351081e-05
+"PCA, both cell types","sex",4,5.48393759888244e-05
+"PCA, both cell types","sex",5,0.000375249085582952
+"PCA, both cell types","sex",6,0.000936419882698658
+"PCA, both cell types","sex",7,0.00013130693654928
+"PCA, both cell types","sex",8,0.00209486730242026
+"PCA, both cell types","sex",9,0.000734996779851227
+"PCA, both cell types","sex",10,0.000354541514484219
+"PCA, both cell types","sex",11,0.00307898168468423
+"PCA, both cell types","sex",12,7.2219349261049e-05
+"PCA, both cell types","sex",13,0.00444291989811951
+"PCA, both cell types","sex",14,0.00143413318704011
+"PCA, both cell types","sex",15,0.000400225765820661
+"PCA, both cell types","age_band",1,0.000250321492732963
+"PCA, both cell types","age_band",2,0.000149753681478182
+"PCA, both cell types","age_band",3,0.00355111581653822
+"PCA, both cell types","age_band",4,0.00612558439153232
+"PCA, both cell types","age_band",5,0.00500151858003151
+"PCA, both cell types","age_band",6,0.000899489141518384
+"PCA, both cell types","age_band",7,0.000812861175299995
+"PCA, both cell types","age_band",8,0.000247759037841577
+"PCA, both cell types","age_band",9,0.00497881890232277
+"PCA, both cell types","age_band",10,0.00257868750520174
+"PCA, both cell types","age_band",11,0.00455560046151626
+"PCA, both cell types","age_band",12,0.0033184783825766
+"PCA, both cell types","age_band",13,0.00135950103455851
+"PCA, both cell types","age_band",14,0.00281435223956716
+"PCA, both cell types","age_band",15,0.000893558400609895
+"PCA, both cell types","log10_counts",1,0.355496710242246
+"PCA, both cell types","log10_counts",2,0.0041086148693813
+"PCA, both cell types","log10_counts",3,0.0108355181758221
+"PCA, both cell types","log10_counts",4,0.00882088801628544
+"PCA, both cell types","log10_counts",5,0.00129057885616712
+"PCA, both cell types","log10_counts",6,0.159129331827146
+"PCA, both cell types","log10_counts",7,0.0993117240933595
+"PCA, both cell types","log10_counts",8,0.0333691532188438
+"PCA, both cell types","log10_counts",9,0.00146721487466861
+"PCA, both cell types","log10_counts",10,0.0108950744602233
+"PCA, both cell types","log10_counts",11,0.114465735732403
+"PCA, both cell types","log10_counts",12,0.0300621366419865
+"PCA, both cell types","log10_counts",13,2.75626386980754e-06
+"PCA, both cell types","log10_counts",14,0.000912761638514725
+"PCA, both cell types","log10_counts",15,0.000237084922509512
+"PCA, both cell types","percent_mt_X",1,0.0330595202302086
+"PCA, both cell types","percent_mt_X",2,0.00117850944612119
+"PCA, both cell types","percent_mt_X",3,0.0491001526142216
+"PCA, both cell types","percent_mt_X",4,0.000353762345946085
+"PCA, both cell types","percent_mt_X",5,0.00365537437484009
+"PCA, both cell types","percent_mt_X",6,0.00803686842369045
+"PCA, both cell types","percent_mt_X",7,0.0124755604898138
+"PCA, both cell types","percent_mt_X",8,3.89781278586909e-06
+"PCA, both cell types","percent_mt_X",9,0.0013298001461437
+"PCA, both cell types","percent_mt_X",10,0.000420012501313405
+"PCA, both cell types","percent_mt_X",11,0.00184774246459762
+"PCA, both cell types","percent_mt_X",12,0.00153414674548003
+"PCA, both cell types","percent_mt_X",13,3.15269785992056e-05
+"PCA, both cell types","percent_mt_X",14,0.00071818214945929
+"PCA, both cell types","percent_mt_X",15,0.0076289034508582
+"PCA within microglial cell","donor_id",1,0.602332557296063
+"PCA within microglial cell","donor_id",2,0.541017577703994
+"PCA within microglial cell","donor_id",3,0.535055104827417
+"PCA within microglial cell","donor_id",4,0.373606962834582
+"PCA within microglial cell","donor_id",5,0.340001831556473
+"PCA within microglial cell","donor_id",6,0.288657772628464
+"PCA within microglial cell","donor_id",7,0.322112420234975
+"PCA within microglial cell","donor_id",8,0.328200254378825
+"PCA within microglial cell","donor_id",9,0.272556909205586
+"PCA within microglial cell","donor_id",10,0.40211264424102
+"PCA within microglial cell","donor_id",11,0.307752118332634
+"PCA within microglial cell","donor_id",12,0.474808843075686
+"PCA within microglial cell","donor_id",13,0.517087038969617
+"PCA within microglial cell","donor_id",14,0.237989818083436
+"PCA within microglial cell","donor_id",15,0.513172046316922
+"PCA within microglial cell","group",1,0.0111299225061126
+"PCA within microglial cell","group",2,0.0139358237472118
+"PCA within microglial cell","group",3,0.0108503452878439
+"PCA within microglial cell","group",4,0.00447125835551299
+"PCA within microglial cell","group",5,0.00259611813090155
+"PCA within microglial cell","group",6,0.00526504663666683
+"PCA within microglial cell","group",7,0.00653097790126889
+"PCA within microglial cell","group",8,6.00676525708277e-06
+"PCA within microglial cell","group",9,0.00422907665395522
+"PCA within microglial cell","group",10,0.000253328179282031
+"PCA within microglial cell","group",11,0.0171586924348893
+"PCA within microglial cell","group",12,0.0167376576374219
+"PCA within microglial cell","group",13,0.0025620276531062
+"PCA within microglial cell","group",14,0.00142947422638717
+"PCA within microglial cell","group",15,9.86758083829642e-05
+"PCA within microglial cell","sex",1,0.000710299034940909
+"PCA within microglial cell","sex",2,0.00030551976529325
+"PCA within microglial cell","sex",3,0.00176028937095285
+"PCA within microglial cell","sex",4,0.00102144166463314
+"PCA within microglial cell","sex",5,0.00200282320294898
+"PCA within microglial cell","sex",6,0.000226276634907596
+"PCA within microglial cell","sex",7,0.00400865936132278
+"PCA within microglial cell","sex",8,0.00465653354097106
+"PCA within microglial cell","sex",9,0.00135385792820075
+"PCA within microglial cell","sex",10,0.00604983444722518
+"PCA within microglial cell","sex",11,0.0268076828798203
+"PCA within microglial cell","sex",12,0.00497579311414265
+"PCA within microglial cell","sex",13,0.339579811734952
+"PCA within microglial cell","sex",14,0.0012778876052234
+"PCA within microglial cell","sex",15,0.328184142170523
+"PCA within microglial cell","age_band",1,0.0208648022013369
+"PCA within microglial cell","age_band",2,0.000550480425148936
+"PCA within microglial cell","age_band",3,0.00855511319372204
+"PCA within microglial cell","age_band",4,0.00118077923775262
+"PCA within microglial cell","age_band",5,0.0111449975570468
+"PCA within microglial cell","age_band",6,0.0041301884270053
+"PCA within microglial cell","age_band",7,0.0110822028731796
+"PCA within microglial cell","age_band",8,0.00700281236934874
+"PCA within microglial cell","age_band",9,0.00470655310841772
+"PCA within microglial cell","age_band",10,0.00161855322163895
+"PCA within microglial cell","age_band",11,0.0245240326899797
+"PCA within microglial cell","age_band",12,0.000735395789611681
+"PCA within microglial cell","age_band",13,0.0403576599623205
+"PCA within microglial cell","age_band",14,0.00138369999101129
+"PCA within microglial cell","age_band",15,0.0190085568041927
+"PCA within microglial cell","log10_counts",1,0.0595422972815582
+"PCA within microglial cell","log10_counts",2,0.000680793794144874
+"PCA within microglial cell","log10_counts",3,0.0179516882940786
+"PCA within microglial cell","log10_counts",4,0.0327534230346995
+"PCA within microglial cell","log10_counts",5,0.248191605159979
+"PCA within microglial cell","log10_counts",6,0.18312740052897
+"PCA within microglial cell","log10_counts",7,0.14563936998571
+"PCA within microglial cell","log10_counts",8,0.0116290719006921
+"PCA within microglial cell","log10_counts",9,0.0092164884882987
+"PCA within microglial cell","log10_counts",10,0.0336082495886497
+"PCA within microglial cell","log10_counts",11,0.0279953850644079
+"PCA within microglial cell","log10_counts",12,0.00017653613222357
+"PCA within microglial cell","log10_counts",13,0.0178679542528275
+"PCA within microglial cell","log10_counts",14,0.000538299514743157
+"PCA within microglial cell","log10_counts",15,0.000785076405347085
+"PCA within microglial cell","percent_mt_X",1,0.00329346367171879
+"PCA within microglial cell","percent_mt_X",2,0.0407409393236567
+"PCA within microglial cell","percent_mt_X",3,0.00072313320634354
+"PCA within microglial cell","percent_mt_X",4,0.0171070821520432
+"PCA within microglial cell","percent_mt_X",5,0.00227418450389061
+"PCA within microglial cell","percent_mt_X",6,0.0109781089897946
+"PCA within microglial cell","percent_mt_X",7,0.000141773514709898
+"PCA within microglial cell","percent_mt_X",8,0.000413111008918721
+"PCA within microglial cell","percent_mt_X",9,0.0033299268726974
+"PCA within microglial cell","percent_mt_X",10,0.000960817000530967
+"PCA within microglial cell","percent_mt_X",11,0.00239139285637235
+"PCA within microglial cell","percent_mt_X",12,2.5985143687679e-05
+"PCA within microglial cell","percent_mt_X",13,0.0013896743120253
+"PCA within microglial cell","percent_mt_X",14,6.8873743812925e-05
+"PCA within microglial cell","percent_mt_X",15,0.00455473173106147
+"PCA within astrocyte","donor_id",1,0.200094243689547
+"PCA within astrocyte","donor_id",2,0.583974833717762
+"PCA within astrocyte","donor_id",3,0.695555172983506
+"PCA within astrocyte","donor_id",4,0.286813457082062
+"PCA within astrocyte","donor_id",5,0.332685765930331
+"PCA within astrocyte","donor_id",6,0.583105185354897
+"PCA within astrocyte","donor_id",7,0.453919439537971
+"PCA within astrocyte","donor_id",8,0.373877037628352
+"PCA within astrocyte","donor_id",9,0.415360526903085
+"PCA within astrocyte","donor_id",10,0.383175978764938
+"PCA within astrocyte","donor_id",11,0.809732613677252
+"PCA within astrocyte","donor_id",12,0.325426138788461
+"PCA within astrocyte","donor_id",13,0.366926628984153
+"PCA within astrocyte","donor_id",14,0.260867545014931
+"PCA within astrocyte","donor_id",15,0.335477172058707
+"PCA within astrocyte","group",1,0.00545966053703006
+"PCA within astrocyte","group",2,0.00255154073132902
+"PCA within astrocyte","group",3,4.82312500461601e-05
+"PCA within astrocyte","group",4,0.000366060759830922
+"PCA within astrocyte","group",5,0.00109022940048276
+"PCA within astrocyte","group",6,0.0273139259218074
+"PCA within astrocyte","group",7,0.000796544990084525
+"PCA within astrocyte","group",8,0.00726200362654916
+"PCA within astrocyte","group",9,0.0567418691940875
+"PCA within astrocyte","group",10,0.00440686734991724
+"PCA within astrocyte","group",11,0.0069285786490122
+"PCA within astrocyte","group",12,0.00130236829766706
+"PCA within astrocyte","group",13,0.000190709126389521
+"PCA within astrocyte","group",14,0.000960022844848751
+"PCA within astrocyte","group",15,0.00284070623980093
+"PCA within astrocyte","sex",1,0.00148025863294532
+"PCA within astrocyte","sex",2,2.5508781852257e-05
+"PCA within astrocyte","sex",3,0.000133016821819765
+"PCA within astrocyte","sex",4,0.00183455401392596
+"PCA within astrocyte","sex",5,0.00377630396823947
+"PCA within astrocyte","sex",6,0.000219798032023322
+"PCA within astrocyte","sex",7,0.0200779352265243
+"PCA within astrocyte","sex",8,0.0237673243629732
+"PCA within astrocyte","sex",9,3.00903972322297e-05
+"PCA within astrocyte","sex",10,6.88334704777027e-05
+"PCA within astrocyte","sex",11,0.749892195526535
+"PCA within astrocyte","sex",12,0.00301016419403699
+"PCA within astrocyte","sex",13,0.0156121421696692
+"PCA within astrocyte","sex",14,0.0142344913317017
+"PCA within astrocyte","sex",15,3.78615729151877e-05
+"PCA within astrocyte","age_band",1,0.000197650085885459
+"PCA within astrocyte","age_band",2,0.00670267660899126
+"PCA within astrocyte","age_band",3,0.00529111117434777
+"PCA within astrocyte","age_band",4,0.00037562566157856
+"PCA within astrocyte","age_band",5,0.000421079694279292
+"PCA within astrocyte","age_band",6,0.00115178288471174
+"PCA within astrocyte","age_band",7,0.00266344634743598
+"PCA within astrocyte","age_band",8,0.00354813430327638
+"PCA within astrocyte","age_band",9,0.00712893272310733
+"PCA within astrocyte","age_band",10,0.00484848950971239
+"PCA within astrocyte","age_band",11,0.0681048680398781
+"PCA within astrocyte","age_band",12,0.00241270277937078
+"PCA within astrocyte","age_band",13,0.00101485135429957
+"PCA within astrocyte","age_band",14,0.00525029002601274
+"PCA within astrocyte","age_band",15,0.00128850909643563
+"PCA within astrocyte","log10_counts",1,0.0296049171511983
+"PCA within astrocyte","log10_counts",2,0.0452973409743718
+"PCA within astrocyte","log10_counts",3,0.0196805259066568
+"PCA within astrocyte","log10_counts",4,0.283752261573117
+"PCA within astrocyte","log10_counts",5,0.106233813418578
+"PCA within astrocyte","log10_counts",6,0.20011175917319
+"PCA within astrocyte","log10_counts",7,0.0476377511231466
+"PCA within astrocyte","log10_counts",8,0.00732852353138103
+"PCA within astrocyte","log10_counts",9,5.00183875227211e-05
+"PCA within astrocyte","log10_counts",10,0.0346898897102762
+"PCA within astrocyte","log10_counts",11,0.00126168151704997
+"PCA within astrocyte","log10_counts",12,0.000585214193026595
+"PCA within astrocyte","log10_counts",13,0.00208793226518489
+"PCA within astrocyte","log10_counts",14,4.72123087551513e-05
+"PCA within astrocyte","log10_counts",15,3.89727883920443e-05
+"PCA within astrocyte","percent_mt_X",1,0.000399902448701361
+"PCA within astrocyte","percent_mt_X",2,0.121297491260789
+"PCA within astrocyte","percent_mt_X",3,3.14743442719756e-06
+"PCA within astrocyte","percent_mt_X",4,0.0222750228547051
+"PCA within astrocyte","percent_mt_X",5,0.0208227000480448
+"PCA within astrocyte","percent_mt_X",6,1.02824593138928e-05
+"PCA within astrocyte","percent_mt_X",7,0.00723986061981874
+"PCA within astrocyte","percent_mt_X",8,0.00951746109933382
+"PCA within astrocyte","percent_mt_X",9,0.10115731172248
+"PCA within astrocyte","percent_mt_X",10,0.0528161968088651
+"PCA within astrocyte","percent_mt_X",11,0.0254483937808888
+"PCA within astrocyte","percent_mt_X",12,0.00146983608798057
+"PCA within astrocyte","percent_mt_X",13,0.00332027862153728
+"PCA within astrocyte","percent_mt_X",14,0.20125251288674
+"PCA within astrocyte","percent_mt_X",15,0.0140098936388673
+"Harmony, both cell types","cell_type",1,0.979809131178907
+"Harmony, both cell types","cell_type",2,0.00167436085731221
+"Harmony, both cell types","cell_type",3,0.00044516500189673
+"Harmony, both cell types","cell_type",4,0.000271914700878617
+"Harmony, both cell types","cell_type",5,2.95406985049151e-05
+"Harmony, both cell types","cell_type",6,0.00554113252092159
+"Harmony, both cell types","cell_type",7,0.000127236911463657
+"Harmony, both cell types","cell_type",8,0.00179744326426734
+"Harmony, both cell types","cell_type",9,4.48715201805117e-05
+"Harmony, both cell types","cell_type",10,0.000874710155249758
+"Harmony, both cell types","cell_type",11,0.00251488622629548
+"Harmony, both cell types","cell_type",12,0.000128889040185043
+"Harmony, both cell types","cell_type",13,0.000859749498182016
+"Harmony, both cell types","cell_type",14,8.01409278161636e-07
+"Harmony, both cell types","cell_type",15,0.000670792149687238
+"Harmony, both cell types","donor_id",1,0.028670996090551
+"Harmony, both cell types","donor_id",2,0.0366478214052398
+"Harmony, both cell types","donor_id",3,0.039038669211527
+"Harmony, both cell types","donor_id",4,0.0497022635379804
+"Harmony, both cell types","donor_id",5,0.0110644268200096
+"Harmony, both cell types","donor_id",6,0.0122776770155083
+"Harmony, both cell types","donor_id",7,0.0131403318612801
+"Harmony, both cell types","donor_id",8,0.012007185747179
+"Harmony, both cell types","donor_id",9,0.0173673566793493
+"Harmony, both cell types","donor_id",10,0.0240007991977825
+"Harmony, both cell types","donor_id",11,0.0112479012175059
+"Harmony, both cell types","donor_id",12,0.0100269896935977
+"Harmony, both cell types","donor_id",13,0.017191884246054
+"Harmony, both cell types","donor_id",14,0.00601390300791826
+"Harmony, both cell types","donor_id",15,0.0106372187405079
+"Harmony, both cell types","group",1,9.63667903357557e-05
+"Harmony, both cell types","group",2,0.000281234281666931
+"Harmony, both cell types","group",3,0.000214696252733404
+"Harmony, both cell types","group",4,2.20798096574049e-05
+"Harmony, both cell types","group",5,0.000427374964862337
+"Harmony, both cell types","group",6,2.94191323140236e-05
+"Harmony, both cell types","group",7,7.15479383961437e-07
+"Harmony, both cell types","group",8,9.08791451400548e-05
+"Harmony, both cell types","group",9,0.000584537180888134
+"Harmony, both cell types","group",10,0.000657344322980813
+"Harmony, both cell types","group",11,1.55667462709008e-06
+"Harmony, both cell types","group",12,0.000699870144908021
+"Harmony, both cell types","group",13,0.000197325340346999
+"Harmony, both cell types","group",14,0.000152778314342017
+"Harmony, both cell types","group",15,0.000221934671174706
+"Harmony, both cell types","sex",1,2.03346540370575e-05
+"Harmony, both cell types","sex",2,0.000207651941893539
+"Harmony, both cell types","sex",3,5.95257847457731e-08
+"Harmony, both cell types","sex",4,1.23241976888178e-05
+"Harmony, both cell types","sex",5,2.54461914874771e-05
+"Harmony, both cell types","sex",6,2.32040597355487e-05
+"Harmony, both cell types","sex",7,6.53545119111421e-06
+"Harmony, both cell types","sex",8,0.000128330256200182
+"Harmony, both cell types","sex",9,4.04977235165527e-05
+"Harmony, both cell types","sex",10,1.70854846057722e-05
+"Harmony, both cell types","sex",11,0.000176105463203902
+"Harmony, both cell types","sex",12,4.74479538969952e-06
+"Harmony, both cell types","sex",13,0.000217884634943322
+"Harmony, both cell types","sex",14,5.57649181828213e-05
+"Harmony, both cell types","sex",15,1.4240402841037e-05
+"Harmony, both cell types","age_band",1,0.000358882502912938
+"Harmony, both cell types","age_band",2,0.000253321222219549
+"Harmony, both cell types","age_band",3,0.000429924730634967
+"Harmony, both cell types","age_band",4,0.00054429839009118
+"Harmony, both cell types","age_band",5,0.000287981167091722
+"Harmony, both cell types","age_band",6,8.09524176486054e-05
+"Harmony, both cell types","age_band",7,5.06003970901503e-05
+"Harmony, both cell types","age_band",8,6.16561622046596e-06
+"Harmony, both cell types","age_band",9,0.000280509463971734
+"Harmony, both cell types","age_band",10,0.000175211706555989
+"Harmony, both cell types","age_band",11,0.000224345799764047
+"Harmony, both cell types","age_band",12,0.000135730253060351
+"Harmony, both cell types","age_band",13,9.07633057281032e-05
+"Harmony, both cell types","age_band",14,0.000104035231637045
+"Harmony, both cell types","age_band",15,6.15756288119274e-05
+"Harmony, both cell types","log10_counts",1,0.341038393749596
+"Harmony, both cell types","log10_counts",2,0.00681515344207084
+"Harmony, both cell types","log10_counts",3,0.0243737347456422
+"Harmony, both cell types","log10_counts",4,0.0104086687729
+"Harmony, both cell types","log10_counts",5,9.3447614416764e-05
+"Harmony, both cell types","log10_counts",6,0.1292773648613
+"Harmony, both cell types","log10_counts",7,0.0827066623180551
+"Harmony, both cell types","log10_counts",8,0.0182717137226028
+"Harmony, both cell types","log10_counts",9,0.000671885864563682
+"Harmony, both cell types","log10_counts",10,0.00885833388053825
+"Harmony, both cell types","log10_counts",11,0.102461953603397
+"Harmony, both cell types","log10_counts",12,0.0586938918855201
+"Harmony, both cell types","log10_counts",13,0.000133684247649257
+"Harmony, both cell types","log10_counts",14,0.0010950660331559
+"Harmony, both cell types","log10_counts",15,0.000586371465710611
+"Harmony, both cell types","percent_mt_X",1,0.0304887144264018
+"Harmony, both cell types","percent_mt_X",2,0.00230460435404511
+"Harmony, both cell types","percent_mt_X",3,0.0163459968799413
+"Harmony, both cell types","percent_mt_X",4,0.00024727838613392
+"Harmony, both cell types","percent_mt_X",5,0.00140683217392079
+"Harmony, both cell types","percent_mt_X",6,0.00951895404873682
+"Harmony, both cell types","percent_mt_X",7,0.0259106623189923
+"Harmony, both cell types","percent_mt_X",8,0.000835533280016842
+"Harmony, both cell types","percent_mt_X",9,0.000207172034299763
+"Harmony, both cell types","percent_mt_X",10,0.0054818769913656
+"Harmony, both cell types","percent_mt_X",11,7.35318832221221e-05
+"Harmony, both cell types","percent_mt_X",12,0.000481957268548272
+"Harmony, both cell types","percent_mt_X",13,0.00224513570556906
+"Harmony, both cell types","percent_mt_X",14,5.11040982906774e-05
+"Harmony, both cell types","percent_mt_X",15,0.0045012852485885
