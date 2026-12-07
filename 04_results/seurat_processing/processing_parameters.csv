@@ -1,0 +1,7 @@
+"parameter","value"
+"normalisation","LogNormalize (1e4)"
+"n_hvg","2978"
+"hvg_exclusions","MT, ribosomal, sex genes"
+"n_pcs","15"
+"max_nuclei_per_donor_celltype","100"
+"harmony_variable","donor_id"
