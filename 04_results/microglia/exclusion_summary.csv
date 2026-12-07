@@ -1,0 +1,2 @@
+"clusters","marker_genes","threshold","pct_cluster_nuclei_caught","sampled_microglia","total_microglia","excluded","pct_excluded"
+"10,46,39","SNAP25,SYT1,RBFOX3,STMN2,GAP43,NRGN",0.00219,6.8,41170,92090,2503,2.7
