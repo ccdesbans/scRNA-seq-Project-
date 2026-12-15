@@ -1,0 +1,2 @@
+"n_genes_total","n_genes_compared","n_significant_microglia","n_significant_astrocyte","n_microglia_only","n_astrocyte_only","n_shared_significant","n_shared_same_direction","n_shared_opposite_direction","logFC_correlation"
+20602,12121,1728,4574,1165,4011,563,499,64,0.359946051227892
