@@ -1,0 +1,201 @@
+R version 4.5.1 (2025-06-13 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] LC_COLLATE=English_United States.utf8 
+[2] LC_CTYPE=English_United States.utf8   
+[3] LC_MONETARY=English_United States.utf8
+[4] LC_NUMERIC=C                          
+[5] LC_TIME=English_United States.utf8    
+
+time zone: Europe/Paris
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices
+[5] utils     datasets  methods   base     
+
+other attached packages:
+ [1] future_1.80.0         
+ [2] org.Hs.eg.db_3.22.0   
+ [3] AnnotationDbi_1.72.0  
+ [4] IRanges_2.44.0        
+ [5] S4Vectors_0.48.1      
+ [6] Biobase_2.70.0        
+ [7] BiocGenerics_0.56.0   
+ [8] generics_0.1.4        
+ [9] clusterProfiler_4.18.4
+[10] fgsea_1.36.2          
+[11] edgeR_4.8.2           
+[12] limma_3.66.0          
+[13] msigdbr_26.1.1        
+[14] pheatmap_1.0.13       
+[15] ggrepel_0.9.8         
+[16] ggplot2_4.0.3         
+[17] harmony_2.0.5         
+[18] Rcpp_1.1.2            
+[19] Seurat_5.5.1          
+[20] SeuratObject_5.4.0    
+[21] sp_2.2-3              
+[22] Matrix_1.7-6          
+[23] hdf5r_1.3.16          
+
+loaded via a namespace (and not attached):
+  [1] RcppAnnoy_0.0.23       
+  [2] splines_4.5.1          
+  [3] later_1.4.8            
+  [4] ggplotify_0.1.4        
+  [5] tibble_3.3.1           
+  [6] R.oo_1.27.1            
+  [7] polyclip_1.10-7        
+  [8] fastDummies_1.7.6      
+  [9] lifecycle_1.0.5        
+ [10] globals_0.20.0         
+ [11] lattice_0.23-1         
+ [12] MASS_7.3-66            
+ [13] magrittr_2.0.5         
+ [14] plotly_4.12.1          
+ [15] httpuv_1.6.17          
+ [16] otel_0.2.0             
+ [17] ggtangle_0.1.6         
+ [18] sctransform_0.4.3      
+ [19] spam_2.11-4            
+ [20] spatstat.sparse_3.2-0  
+ [21] reticulate_1.47.0      
+ [22] cowplot_1.2.0          
+ [23] pbapply_1.7-5          
+ [24] DBI_1.3.0              
+ [25] RColorBrewer_1.1-3     
+ [26] abind_1.4-8            
+ [27] Rtsne_0.17             
+ [28] purrr_1.2.2            
+ [29] R.utils_2.13.0         
+ [30] yulab.utils_0.2.7      
+ [31] tweenr_2.0.3           
+ [32] gdtools_0.6.0          
+ [33] enrichplot_1.30.5      
+ [34] irlba_2.3.7            
+ [35] listenv_1.1.0          
+ [36] spatstat.utils_3.2-5   
+ [37] tidytree_0.5.0         
+ [38] goftest_1.2-3          
+ [39] RSpectra_0.16-2        
+ [40] spatstat.random_3.5-1  
+ [41] fitdistrplus_1.2-6     
+ [42] parallelly_1.48.0      
+ [43] codetools_0.2-20       
+ [44] ggforce_0.6.0          
+ [45] DOSE_4.4.0             
+ [46] tidyselect_1.2.1       
+ [47] aplot_0.3.2            
+ [48] farver_2.1.2           
+ [49] matrixStats_1.5.0      
+ [50] spatstat.explore_3.8-2 
+ [51] Seqinfo_1.0.0          
+ [52] jsonlite_2.0.0         
+ [53] progressr_1.1.0        
+ [54] ggridges_0.5.7         
+ [55] survival_3.8-12        
+ [56] systemfonts_1.3.5      
+ [57] tools_4.5.1            
+ [58] ggnewscale_0.5.2       
+ [59] ragg_1.5.2             
+ [60] treeio_1.34.0          
+ [61] ica_1.0-3              
+ [62] glue_1.8.1             
+ [63] gridExtra_2.3.1        
+ [64] qvalue_2.42.0          
+ [65] dplyr_1.2.1            
+ [66] withr_3.0.3            
+ [67] BiocManager_1.30.27    
+ [68] fastmap_1.2.0          
+ [69] digest_0.6.39          
+ [70] R6_2.6.1               
+ [71] mime_0.13              
+ [72] gridGraphics_0.5-1     
+ [73] textshaping_1.1.0      
+ [74] scattermore_1.2        
+ [75] GO.db_3.22.0           
+ [76] tensor_1.5.1           
+ [77] spatstat.data_3.1-9    
+ [78] RSQLite_3.53.3         
+ [79] R.methodsS3_1.8.2      
+ [80] RhpcBLASctl_0.23-42    
+ [81] tidyr_1.3.2            
+ [82] fontLiberation_0.1.0   
+ [83] data.table_1.18.6.1    
+ [84] httr_1.4.9             
+ [85] htmlwidgets_1.6.4      
+ [86] scatterpie_0.2.6       
+ [87] uwot_0.2.5             
+ [88] pkgconfig_2.0.3        
+ [89] gtable_0.3.6           
+ [90] blob_1.3.0             
+ [91] lmtest_0.9-40          
+ [92] S7_0.2.2               
+ [93] XVector_0.50.0         
+ [94] htmltools_0.5.9        
+ [95] fontBitstreamVera_0.1.1
+ [96] dotCall64_1.2          
+ [97] scales_1.4.0           
+ [98] png_0.1-9              
+ [99] spatstat.univar_3.2-0  
+[100] ggfun_0.2.3            
+[101] reshape2_1.4.5         
+[102] nlme_3.1-171           
+[103] cachem_1.1.0           
+[104] zoo_1.9-0              
+[105] stringr_1.6.0          
+[106] KernSmooth_2.23-27     
+[107] vipor_0.4.7            
+[108] parallel_4.5.1         
+[109] miniUI_0.1.2           
+[110] ggrastr_1.0.2          
+[111] pillar_1.11.1          
+[112] grid_4.5.1             
+[113] vctrs_0.7.3            
+[114] RANN_2.6.3             
+[115] promises_1.5.0         
+[116] tidydr_0.0.7           
+[117] xtable_1.8-8           
+[118] cluster_2.1.8.3        
+[119] beeswarm_0.4.0         
+[120] cli_3.6.6              
+[121] locfit_1.5-9.12        
+[122] compiler_4.5.1         
+[123] rlang_1.3.0            
+[124] crayon_1.5.3           
+[125] future.apply_1.21.0    
+[126] labeling_0.4.3         
+[127] ggbeeswarm_0.7.3       
+[128] plyr_1.8.9             
+[129] fs_2.1.0               
+[130] ggiraph_0.9.9          
+[131] stringi_1.8.9          
+[132] viridisLite_0.4.3      
+[133] deldir_2.0-4           
+[134] BiocParallel_1.44.0    
+[135] assertthat_0.2.1       
+[136] Biostrings_2.78.0      
+[137] lazyeval_0.2.3         
+[138] spatstat.geom_3.8-2    
+[139] fontquiver_0.2.1       
+[140] GOSemSim_2.36.0        
+[141] RcppHNSW_0.7.0         
+[142] patchwork_1.3.2        
+[143] bit64_4.8.6            
+[144] KEGGREST_1.50.0        
+[145] statmod_1.5.2          
+[146] shiny_1.14.0           
+[147] ROCR_1.0-12            
+[148] igraph_2.3.3           
+[149] memoise_2.0.1          
+[150] ggtree_4.0.5           
+[151] fastmatch_1.1-8        
+[152] bit_4.6.0              
+[153] gson_0.2.2             
+[154] ape_5.8-1              
