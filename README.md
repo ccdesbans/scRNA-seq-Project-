@@ -25,9 +25,9 @@ Clusters were annotated with module scores for cell-identity markers (microglia,
 ### Pathway Enrichment Analysis 
 All tested genes were ranked by their AD-vs-control statistic and analysed with pre-ranked GSEA (fgsea) against MSigDB Hallmark, GO Biological Process and Reactome collections, plus custom microglia and astrocyte state gene sets. GO over-representation analysis (clusterProfiler) of significant genes was used as a complementary check. Microglia and astrocyte results were then compared by gene and by pathway.
 ## Main Results 
-Microglia(443 donors): 1,728 differentially expressed genes (890 up, 838 down). *APOE*, *GPNMB* and *CHI3L1* were increased, and the homeostatic genes *CX3CR1* and *BIN1* were decreased. A DAM-like gene set trended upwards (NES 1.56, FDR 0.051), and TNFα/NF-κB and immediate-early stress genes were reduced.
+Microglia: 1,728 differentially expressed genes (890 up, 838 down). *APOE*, *GPNMB* and *CHI3L1* were increased, and the homeostatic genes *CX3CR1* and *BIN1* were decreased. A DAM-like gene set trended upwards (NES 1.56, FDR 0.051), and TNFα/NF-κB and immediate-early stress genes were reduced.
 
-Astrocytes(469 donors): 4,574 differentially expressed genes (1,944 up, 2,630 down). Cytoskeletal, ECM and reactive genes (*NES*, *VIM*, *NPNT*, *NHSL2*) were increased. Homeostatic transporters (*SLC1A2*, *SLC1A3*, *GLUL*) and genes for oxidative phosphorylation, fatty-acid metabolism and cholesterol synthesis were decreased.
+Astrocytes: 4,574 differentially expressed genes (1,944 up, 2,630 down). Cytoskeletal, ECM and reactive genes (*NES*, *VIM*, *NPNT*, *NHSL2*) were increased. Homeostatic transporters (*SLC1A2*, *SLC1A3*, *GLUL*) and genes for oxidative phosphorylation, fatty-acid metabolism and cholesterol synthesis were decreased.
 
 Comparison: log2 fold changes were only weakly correlated (r = 0.36). 563 genes were significant in both cell types, 89% of them in the same direction. Translation and ribosome pathways were down, and endocytosis pathways up, in both. *APOE*, *APOC1* and *CD9* changed in opposite directions (up in microglia, down in astrocytes).
 
